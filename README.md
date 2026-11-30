@@ -196,12 +196,6 @@ The iPhone app's tests run from Xcode (the `AHForever` scheme), and the Android 
 
 ## About Tower Mountain Studios
 
-<a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="120"></a>
-
-Auction House Forever is made by [Tower Mountain Studios](https://towermountainstudios.com/), a custom AI
-software agency in Spokane, Washington. The studio designs and builds AI software and tools for businesses
-across the Inland Northwest and beyond, from strategy to shipped systems: on-device and cloud AI, mobile apps
-and the services behind them, like this one.
-
-- **Website:** [towermountainstudios.com](https://towermountainstudios.com/)
-- **Contact:** hello@towermountainstudios.com
+<p><a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="40" align="left"></a>
+Made by <a href="https://towermountainstudios.com/">Tower Mountain Studios</a>, a custom AI software agency in Spokane, WA.<br>
+<a href="mailto:hello@towermountainstudios.com">hello@towermountainstudios.com</a></p>
