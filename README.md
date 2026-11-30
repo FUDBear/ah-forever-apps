@@ -197,5 +197,4 @@ The iPhone app's tests run from Xcode (the `AHForever` scheme), and the Android 
 ## About Tower Mountain Studios
 
 <p><a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="40" align="left"></a>
-Made by <a href="https://towermountainstudios.com/">Tower Mountain Studios</a>, a custom AI software agency in Spokane, WA.<br>
-<a href="mailto:hello@towermountainstudios.com">hello@towermountainstudios.com</a></p>
+Made by <a href="https://towermountainstudios.com/">Tower Mountain Studios</a>, a custom AI software agency in Spokane, WA.</p>
