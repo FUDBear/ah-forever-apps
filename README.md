@@ -9,9 +9,13 @@ can't, both through Firebase AI Logic.
 - **Licence:** Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 - Built between November 18 and 30, 2026 for the #BuildHybridAI hackathon.
 
-This repository holds the three apps: everything that runs on a person's device. The service that collects
-prices is not here, and there are no API keys in it. The apps read prices from the live service, and each
-reads its Firebase settings from a file you supply (see [Running it](#running-it)).
+This repository holds the three apps: everything that runs on a person's device. There are no API keys in
+it. The apps read prices from the live service, and each reads its Firebase settings from a file you supply
+(see [Running it](#running-it)).
+
+> **Why the price service isn't here:** it runs on the owner's own Blizzard API key, and sharing it would go
+> against Blizzard's Developer API Terms of Use. To run the whole thing yourself, get your own key and follow
+> [Running your own copy](docs/SELF-HOSTING.md).
 
 Not affiliated with or endorsed by Blizzard Entertainment.
 
@@ -87,6 +91,7 @@ Four rules shape how the models are used:
 | `AppIcon.icon/` | The app icon, as made in Icon Composer |
 | `data/` | The farm list and the drop table behind its gold-per-hour estimate, as the tests read them |
 | `tools/` | Test cases the three apps share |
+| `docs/` | [Running your own copy](docs/SELF-HOSTING.md) and the [data formats](docs/DATA.md) |
 
 The three apps read the same public JSON and follow the same rules. The logic that checks AI answers exists
 once per platform and must stay in step: `ios/AHForever/Data/MarketAI.swift`,
@@ -95,8 +100,10 @@ Professions tool's sums: `ios/AHForever/Data/Crafts.swift`, `android/app/src/mai
 and `public/crafts.js`, which share one set of test cases (`tools/crafts.test.mjs`).
 
 **Not here:** the price service. Scheduled Cloud Functions fetch every auction house each 30 minutes and
-publish the JSON the apps read at `https://forever-ah-scout.web.app/data/`. The game's API key lives only in
-that service's secret storage.
+publish the JSON the apps read at `https://forever-ah-scout.web.app/data/`. It runs on the owner's Blizzard
+API key, which lives only in that service's secret storage, and sharing it would go against Blizzard's
+Developer API Terms of Use. [Running your own copy](docs/SELF-HOSTING.md) explains how to set up your own,
+and [DATA.md](docs/DATA.md) describes every file the apps read.
 
 ## Running it
 
