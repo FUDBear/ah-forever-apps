@@ -1,0 +1,140 @@
+# XcodeGen spec for the iPhone app. After changing this file, run from ios/:
+#   xcodegen generate
+name: AHForever
+options:
+  bundleIdPrefix: com.tms
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+# Firebase AI Logic runs the app's AI in the cloud (Gemini); Apple's on-device model answers when the phone has one.
+# Build with Xcode 27 or later. On iOS 26 the app uses Firebase AI Logic's hybrid model, which runs both models
+# through Firebase and falls back by itself (needs Xcode 26.2 or later). From iOS 27 Gemini is a model inside
+# Apple's Foundation Models session (needs Xcode 27). An older Xcode still builds, without those two.
+# The cloud half needs GoogleService-Info.plist in AHForever/Resources (not in the repo); run xcodegen after adding it.
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    exactVersion: "12.19.3"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  AHForever:
+    type: application
+    platform: iOS
+    sources:
+      - path: AHForever
+      # The art kit is referenced in place, so a file dropped into design/assets ships on the next build.
+      # Farms and their pictures are not packed in: the app downloads them (see FirestoreFarmSource, FarmArt).
+      - path: ../design/assets
+        type: folder
+        buildPhase: resources
+      # The app icon, made in Icon Composer and kept where it's edited. It replaces the flat AppIcon image.
+      - path: ../AppIcon.icon
+        type: file
+        buildPhase: resources
+    # App Attest lets Firebase App Check recognise App Store builds, which is what lets them ask the cloud AI.
+    entitlements:
+      path: AHForever/AHForever.entitlements
+      properties:
+        com.apple.developer.devicecheck.appattest-environment: production
+    dependencies:
+      - package: Firebase
+        product: FirebaseCore
+      - package: Firebase
+        product: FirebaseAILogic
+      - package: Firebase
+        product: FirebaseAppCheck
+      - package: Firebase
+        product: FirebaseRemoteConfig
+      # The farm list is a document in Firestore, so farms can change without a new version of the app.
+      - package: Firebase
+        product: FirebaseFirestore
+    info:
+      path: AHForever/Info.plist
+      properties:
+        CFBundleName: Auction House Forever
+        CFBundleDisplayName: AH Forever
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        # Price alerts: the app wakes in the background to fetch prices and post notifications.
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.tms.ahforever.alerts
+        UIBackgroundModes:
+          - fetch
+        LSRequiresIPhoneOS: true
+        UIAppFonts:
+          - Cinzel-Variable.ttf
+          - IMFellEnglish-Regular.ttf
+          - IMFellEnglish-Italic.ttf
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIRequiredDeviceCapabilities:
+          - arm64
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIUserInterfaceStyle: Dark
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tms.ahforever
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  AHForeverTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AHForeverTests
+        excludes:
+          - Fixtures
+      - path: AHForeverTests/Fixtures
+        type: folder
+        buildPhase: resources
+      # The farm list and drop table as the repository has them, for the tests only.
+      - path: ../data/farms.json
+        buildPhase: resources
+      - path: ../data/farm-drops.json
+        buildPhase: resources
+      # The recipe list as the site publishes it.
+      - path: ../public/recipes.json
+        buildPhase: resources
+      - path: AHForever.storekit
+        buildPhase: resources
+    dependencies:
+      - target: AHForever
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tms.ahforever.tests
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        "CODE_SIGN_IDENTITY[sdk=iphonesimulator*]": "-"
+# Xcode's local App Store for the no-ads membership. Used when the app is run from Xcode, and by the tests.
+fileGroups:
+  - AHForever.storekit
+schemes:
+  AHForever:
+    build:
+      targets:
+        AHForever: all
+        AHForeverTests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: AHForever.storekit
+      commandLineArguments:
+        # Debug only. Tick it in the scheme to see labelled sample rows while the live deals list is empty.
+        "-sampleDeals": false
+    test:
+      config: Debug
+      targets:
+        - AHForeverTests

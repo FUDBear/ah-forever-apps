@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+*.log
+.env*
+# Firebase's app config for the phone apps. Each developer downloads their own from the Firebase console.
+GoogleService-Info.plist
+google-services.json
+# The Android app: build output, this computer's SDK path, and anything that signs a release.
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+*.jks
+*.keystore

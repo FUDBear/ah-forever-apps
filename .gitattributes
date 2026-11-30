@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+# Windows runs the Gradle wrapper script, which needs Windows line endings.
+*.bat text eol=crlf

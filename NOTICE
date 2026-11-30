@@ -1,0 +1,46 @@
+Auction House Forever
+Copyright 2026 Tower Mountain Studios
+
+The source code, documents and artwork in this repository are licensed under the Apache License,
+Version 2.0 (see LICENSE), except for the files listed below, which carry their own licences.
+
+
+Names and marks
+
+"Auction House Forever", "AH Forever", "Tower Mountain Studios" and the app icon identify Tower Mountain
+Studios' apps. The licence does not grant permission to use them (Apache License 2.0, section 6). A copy
+published under another name is welcome; one published under these names is not.
+
+
+Files under other licences
+
+  data/farm-drops.json
+  public/recipes.json
+      Built from the open cmangos Classic database (https://github.com/cmangos/classic-db). The database
+      is licensed under the GNU General Public License,
+      version 3, and these two files are open data under the same licence. Its text is in
+      LICENSES/GPL-3.0.txt. The apps download both files as data when they run; no code is taken from the
+      database.
+
+  ios/AHForever/Resources/Fonts/Cinzel-Variable.ttf
+  android/app/src/main/res/font/cinzel.ttf
+      The Cinzel typeface, copyright The Cinzel Project Authors, under the SIL Open Font License 1.1.
+      The licence is beside each copy (Cinzel-OFL.txt).
+
+
+Game data
+
+Auction prices, item names and item pictures belong to Blizzard Entertainment. The apps fetch them when
+they run, through Blizzard's developer API and image servers, under Blizzard's Developer API Terms of Use.
+They are not part of this repository's licence, and the small samples under ios/AHForeverTests/Fixtures
+are there only so the tests can run. Auction House Forever is not affiliated with or endorsed by Blizzard
+Entertainment.
+
+data/farms.json is a list of places, creatures and item names put together by hand. Its "source" field
+says where each part came from.
+
+
+Libraries
+
+The apps use the Firebase SDKs (Apache License 2.0) and Google's ML Kit GenAI library, fetched by each
+platform's build tools. None of their code is in this repository.

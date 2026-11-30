@@ -1,0 +1,839 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		029AD44BDE01040C1FB3AEAA /* farm-drops.json in Resources */ = {isa = PBXBuildFile; fileRef = 543294A83AD9AB8A1820587E /* farm-drops.json */; };
+		06B194FF2D5D99768D2E7366 /* assets in Resources */ = {isa = PBXBuildFile; fileRef = 4296B6F9615A5FDDA4408306 /* assets */; };
+		08BA3013062681296893D2DE /* PriceSeries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EE15CF884A8DB4CDA123674 /* PriceSeries.swift */; };
+		0AD815EBAFBE0812C8505BFD /* Panels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE3397C11C17B61820AA9AE /* Panels.swift */; };
+		0B73D788E8D62EF1345D9A51 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1652DD671E29BDAFC1F316C /* Controls.swift */; };
+		109E5DBA5028B3548638F53C /* FirestoreFarmSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B2E852F672093FFC6FD391D /* FirestoreFarmSource.swift */; };
+		19F34086415CFA5A40CB2B33 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 9EF76935A8380DA757983682 /* FirebaseFirestore */; };
+		1BF8D963CA8DE1DB24AB042B /* Cinzel-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6BF85868AAE8CFEEB82283F6 /* Cinzel-Variable.ttf */; };
+		2062A9496E428BC6A9FF9F8D /* AHForever.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 32EE270429ECC65736F48EA2 /* AHForever.storekit */; };
+		24B9CBA4583719EF333FA165 /* Fixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FEF42B88786DAC2916976C4 /* Fixture.swift */; };
+		259C16445BFB8D8BF7B2B52D /* HousePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB078CB4FB0F27C29F432C8 /* HousePicker.swift */; };
+		37895F62CCF30FB516607C03 /* MembershipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C365F1018142AB2E0DAE6F6B /* MembershipTests.swift */; };
+		381291EA9D4286578E4B0804 /* ListsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73A6B18B361C5EBB0AAAB9DD /* ListsTests.swift */; };
+		393DCEB8AAB313CA987D59CD /* DealScanScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C0421DBDC9F542AC459C4D /* DealScanScreen.swift */; };
+		3EE960DFD7C92EC4F92640FE /* PhoneAlertNotifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25AAC443100118CEE6F48B02 /* PhoneAlertNotifier.swift */; };
+		3F09416DC203BDDD55338746 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD4FC93D50B385B3CA248BD /* Theme.swift */; };
+		42836A392CCD181BE2A55789 /* DealAndMoneyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE0B3EF79FE6DC8D613D596 /* DealAndMoneyTests.swift */; };
+		4375EFC041CB9DFCD307619B /* ResetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19835EC422EC723DF8D371CF /* ResetTests.swift */; };
+		488FC8BD2503635327830223 /* Fixtures in Resources */ = {isa = PBXBuildFile; fileRef = 4A166AC8B29C98F185BA0CDB /* Fixtures */; };
+		48965E3286B2C1B24B91A899 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7703C32A9F6D291ADC49C32A /* Models.swift */; };
+		4C2168BA31F3C0845E61D4B4 /* RecentSearches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C019EAAE54BC0789E572D60 /* RecentSearches.swift */; };
+		544E38982F06EA8CD53863E2 /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBC2F75A20B0595FAF0EEFC2 /* Money.swift */; };
+		57135C668368C9934D1BC83A /* Lists.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223ABCBAD8E836EA548B2F75 /* Lists.swift */; };
+		58F5DA9069352C8888EDA204 /* FirebaseAIEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD6FA2E324C432A43908CE3 /* FirebaseAIEngine.swift */; };
+		5933C1254028D453B571CC4D /* AIParts.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFB04FC1BD6C35A8A0D39DEB /* AIParts.swift */; };
+		5A1CD2F96C1D13A64678944D /* MarketAI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7ECBFCDBB09530C37CCA2A /* MarketAI.swift */; };
+		5A84885E1F13318EE9C9E222 /* SearchAndWatchScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24604E11112A01F27C2BE81F /* SearchAndWatchScreens.swift */; };
+		5D57DFF18F87C8908E2F75C0 /* RecentSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10C557A7936D8357F798C63 /* RecentSearchTests.swift */; };
+		628DC62D5EF9270412FEBF80 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3F2F62F42B37E512FC947AF0 /* PrivacyInfo.xcprivacy */; };
+		6779AB01B810113C14A5EE55 /* AHForeverApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 555B0FB4CBB07B5919069D2B /* AHForeverApp.swift */; };
+		68A909D6BA099E21E8E31C85 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015EF8A14DC770E912D059B9 /* RootView.swift */; };
+		68D43E0D007A739D039F218F /* Cinzel-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = C891AEAF552D1C3A58F7C6E6 /* Cinzel-OFL.txt */; };
+		6A80317E20F197287FCDEEF4 /* Crafts.swift in Sources */ = {isa = PBXBuildFile; fileRef = B093E50D371BC2C5F1B04F7C /* Crafts.swift */; };
+		6BF5C2131D40F0B3EEB1C0C4 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = 862C80BD9BB9E576D07B54E4 /* FirebaseRemoteConfig */; };
+		70C61D4A888601A118071396 /* ProfessionScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = B54E112EDB32F5E77F4D7CEF /* ProfessionScreens.swift */; };
+		71FD39BBA2A6BFE199D75824 /* AuctionFilterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A27E9B8189AD70EE5DC041 /* AuctionFilterTests.swift */; };
+		7326625E07EC9ED47F91B988 /* Houses.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF1F4B7BB532848C284C9A2 /* Houses.swift */; };
+		7915427C3CC61E44647BDC85 /* AuctionsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ACDAF3251C8BF08201788AE /* AuctionsScreen.swift */; };
+		791E8CD8166B413D7B82BB41 /* Farms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C728F43036F7FE8C2CDAA9 /* Farms.swift */; };
+		7959BDAC5A205E925D32A65C /* FarmFeedCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12A20099068048E912C84914 /* FarmFeedCache.swift */; };
+		7A550E98A1E4592254B5E7EF /* AdBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5968B1B1174CC84E0B65D88C /* AdBanner.swift */; };
+		7E1B3F2D2B6144262F628A8B /* FarmScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCF18D50EF2FEDB03E5B45BA /* FarmScreens.swift */; };
+		82865593B893AD38D97A530A /* FirebaseSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C3D6FDE3184A8101968A7E /* FirebaseSetup.swift */; };
+		868E0F482DA148FA803CFF0D /* SearchFilters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 929C5BF94C8D7B4B4A310C30 /* SearchFilters.swift */; };
+		86E09BFAD52FA54ED34CEB1A /* DealFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4C71D5D2697DF731D65BF4 /* DealFilter.swift */; };
+		8C26B0E17D59609C0761BF29 /* MarketBriefScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A59936D2BA298BC3AEC5293 /* MarketBriefScreen.swift */; };
+		8FDE295BD5D03A750F1705C1 /* HouseRegionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F63346349FCB31430933ECB /* HouseRegionTests.swift */; };
+		97FC40E97DFB6DFD915313B3 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 577FE57371BDF6EC6CB5EDBB /* FirebaseAppCheck */; };
+		989F25BE6614C874FBC862F7 /* farms.json in Resources */ = {isa = PBXBuildFile; fileRef = 398DB6E51CD68A7BF67FF563 /* farms.json */; };
+		991BA6BC4600875AF821D81F /* Art.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4043EC513C4E534198635EB /* Art.swift */; };
+		998FC12D18AD3B7AE49326DE /* ItemScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378E78C1E2F541F5C3308EEB /* ItemScreen.swift */; };
+		9AD71B4F22919FA14EA3DC2B /* MarketAITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74EC5FFF4AA215A94205A30F /* MarketAITests.swift */; };
+		B1722B5D36CEE65341A602C2 /* PriceAlertTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F6F586C6FB647523FC3D500 /* PriceAlertTests.swift */; };
+		B24F3C6CF4879FE4067F5EE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C3F61B2E0BAC9464B7407D31 /* Assets.xcassets */; };
+		B49C052EDBB7FE50823B8071 /* Membership.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0BF3ED495010CAEFD9696F /* Membership.swift */; };
+		BDA3ADD6A62373B947A22DA8 /* ListParts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20702291AAF41EB98FB02DA8 /* ListParts.swift */; };
+		C1888BB3BEC631770F6445FE /* CraftsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A74EA2094EB13C0C85BE0ACC /* CraftsTests.swift */; };
+		C3AF95EDD1730DE75745C6E6 /* AuctionFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5458E2446FEECA8A40BBB3F /* AuctionFilter.swift */; };
+		C4252206952B37EA9B2F26A6 /* PaintedBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75A8C46D10A14E5A75EAF7DE /* PaintedBackground.swift */; };
+		CBD7D4983656877D20BD8733 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8525BB378CB90E102D960697 /* FirebaseCore */; };
+		CF8E9610779691133ED799FA /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = 75C49C37867D78A7AA6D2D61 /* FirebaseAILogic */; };
+		D0226F085621121CAC26EACC /* FarmArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50EE9E3DC4977F7816D870DA /* FarmArt.swift */; };
+		D0D63312D4A86D165C6F141D /* Money+Items.swift in Sources */ = {isa = PBXBuildFile; fileRef = EECA41B3A6A9E37E4E9ACBEB /* Money+Items.swift */; };
+		DE580B6705591A3B78B0FCEB /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FC4B99402C1F216E80A68526 /* AppIcon.icon */; };
+		E12A2BF4FE490051996BDD38 /* recipes.json in Resources */ = {isa = PBXBuildFile; fileRef = 48B50AC7132168A15B63049C /* recipes.json */; };
+		E195B38D143FA0F71EDDD71D /* DataLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D10C5F13715F771D3FCFFA /* DataLoaderTests.swift */; };
+		E4D6377FFEC03E749C49F4C6 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D259989FFEA6E374A0481208 /* Haptics.swift */; };
+		EB1618B13142695F9758ED82 /* ModelDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F65D41F4CC5F6774A930560 /* ModelDecodingTests.swift */; };
+		ECDFE03E2B7F8ADA834B6C0C /* PriceAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10965147EEE27B5DA69A6C5 /* PriceAlerts.swift */; };
+		F9F58EBEBE15E7FA412393EB /* DataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5371A3D431C60FC3274C09A6 /* DataLoader.swift */; };
+		FCF1061567533F8F04B162FD /* MoreScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E68FB7EDBA47FF2DCB0EB0 /* MoreScreens.swift */; };
+		FFC37A955A6240F52A2A27A6 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B7EAC78F7A34FA2C659CA7 /* AppModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		57BA3CEFB6DC7FA9A8ED0F25 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BCF13259DA2F088A2C2A55B0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 062D4F8B04F6FE76B56B3CFB;
+			remoteInfo = AHForever;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		015EF8A14DC770E912D059B9 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		07A27E9B8189AD70EE5DC041 /* AuctionFilterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionFilterTests.swift; sourceTree = "<group>"; };
+		0A59936D2BA298BC3AEC5293 /* MarketBriefScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketBriefScreen.swift; sourceTree = "<group>"; };
+		12A20099068048E912C84914 /* FarmFeedCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmFeedCache.swift; sourceTree = "<group>"; };
+		19835EC422EC723DF8D371CF /* ResetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResetTests.swift; sourceTree = "<group>"; };
+		1EE15CF884A8DB4CDA123674 /* PriceSeries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceSeries.swift; sourceTree = "<group>"; };
+		20702291AAF41EB98FB02DA8 /* ListParts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListParts.swift; sourceTree = "<group>"; };
+		223ABCBAD8E836EA548B2F75 /* Lists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lists.swift; sourceTree = "<group>"; };
+		23C3D6FDE3184A8101968A7E /* FirebaseSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseSetup.swift; sourceTree = "<group>"; };
+		24604E11112A01F27C2BE81F /* SearchAndWatchScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchAndWatchScreens.swift; sourceTree = "<group>"; };
+		25AAC443100118CEE6F48B02 /* PhoneAlertNotifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAlertNotifier.swift; sourceTree = "<group>"; };
+		2AE3397C11C17B61820AA9AE /* Panels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panels.swift; sourceTree = "<group>"; };
+		32EE270429ECC65736F48EA2 /* AHForever.storekit */ = {isa = PBXFileReference; path = AHForever.storekit; sourceTree = "<group>"; };
+		33C807B6E0634F24CD1B0FB5 /* AHForever.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AHForever.entitlements; sourceTree = "<group>"; };
+		378E78C1E2F541F5C3308EEB /* ItemScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemScreen.swift; sourceTree = "<group>"; };
+		398DB6E51CD68A7BF67FF563 /* farms.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = farms.json; sourceTree = "<group>"; };
+		3ACDAF3251C8BF08201788AE /* AuctionsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionsScreen.swift; sourceTree = "<group>"; };
+		3F2F62F42B37E512FC947AF0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		41E68FB7EDBA47FF2DCB0EB0 /* MoreScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreScreens.swift; sourceTree = "<group>"; };
+		4296B6F9615A5FDDA4408306 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = assets; path = ../design/assets; sourceTree = SOURCE_ROOT; };
+		4358A2E06064D06F7E17B095 /* AHForever.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AHForever.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		48B50AC7132168A15B63049C /* recipes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = recipes.json; sourceTree = "<group>"; };
+		4A166AC8B29C98F185BA0CDB /* Fixtures */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fixtures; path = AHForeverTests/Fixtures; sourceTree = SOURCE_ROOT; };
+		4C019EAAE54BC0789E572D60 /* RecentSearches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentSearches.swift; sourceTree = "<group>"; };
+		4F65D41F4CC5F6774A930560 /* ModelDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelDecodingTests.swift; sourceTree = "<group>"; };
+		50EE9E3DC4977F7816D870DA /* FarmArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmArt.swift; sourceTree = "<group>"; };
+		5371A3D431C60FC3274C09A6 /* DataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataLoader.swift; sourceTree = "<group>"; };
+		543294A83AD9AB8A1820587E /* farm-drops.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "farm-drops.json"; sourceTree = "<group>"; };
+		54B7EAC78F7A34FA2C659CA7 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		555B0FB4CBB07B5919069D2B /* AHForeverApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AHForeverApp.swift; sourceTree = "<group>"; };
+		5968B1B1174CC84E0B65D88C /* AdBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdBanner.swift; sourceTree = "<group>"; };
+		5C7ECBFCDBB09530C37CCA2A /* MarketAI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketAI.swift; sourceTree = "<group>"; };
+		69D10C5F13715F771D3FCFFA /* DataLoaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataLoaderTests.swift; sourceTree = "<group>"; };
+		6BF85868AAE8CFEEB82283F6 /* Cinzel-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Cinzel-Variable.ttf"; sourceTree = "<group>"; };
+		73A6B18B361C5EBB0AAAB9DD /* ListsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsTests.swift; sourceTree = "<group>"; };
+		74EC5FFF4AA215A94205A30F /* MarketAITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketAITests.swift; sourceTree = "<group>"; };
+		75A8C46D10A14E5A75EAF7DE /* PaintedBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintedBackground.swift; sourceTree = "<group>"; };
+		75C728F43036F7FE8C2CDAA9 /* Farms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Farms.swift; sourceTree = "<group>"; };
+		7703C32A9F6D291ADC49C32A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		7E4C71D5D2697DF731D65BF4 /* DealFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealFilter.swift; sourceTree = "<group>"; };
+		7F63346349FCB31430933ECB /* HouseRegionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseRegionTests.swift; sourceTree = "<group>"; };
+		7F6F586C6FB647523FC3D500 /* PriceAlertTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceAlertTests.swift; sourceTree = "<group>"; };
+		8B2E852F672093FFC6FD391D /* FirestoreFarmSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreFarmSource.swift; sourceTree = "<group>"; };
+		8FD4FC93D50B385B3CA248BD /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		929C5BF94C8D7B4B4A310C30 /* SearchFilters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchFilters.swift; sourceTree = "<group>"; };
+		9BD6FA2E324C432A43908CE3 /* FirebaseAIEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseAIEngine.swift; sourceTree = "<group>"; };
+		9FEF42B88786DAC2916976C4 /* Fixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fixture.swift; sourceTree = "<group>"; };
+		A10965147EEE27B5DA69A6C5 /* PriceAlerts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceAlerts.swift; sourceTree = "<group>"; };
+		A4043EC513C4E534198635EB /* Art.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Art.swift; sourceTree = "<group>"; };
+		A74EA2094EB13C0C85BE0ACC /* CraftsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CraftsTests.swift; sourceTree = "<group>"; };
+		AA0BF3ED495010CAEFD9696F /* Membership.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Membership.swift; sourceTree = "<group>"; };
+		B093E50D371BC2C5F1B04F7C /* Crafts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crafts.swift; sourceTree = "<group>"; };
+		B372AF70976B0D609CA7852E /* AHForeverTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AHForeverTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B54E112EDB32F5E77F4D7CEF /* ProfessionScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionScreens.swift; sourceTree = "<group>"; };
+		BCF18D50EF2FEDB03E5B45BA /* FarmScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarmScreens.swift; sourceTree = "<group>"; };
+		C10C557A7936D8357F798C63 /* RecentSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentSearchTests.swift; sourceTree = "<group>"; };
+		C1652DD671E29BDAFC1F316C /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		C365F1018142AB2E0DAE6F6B /* MembershipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MembershipTests.swift; sourceTree = "<group>"; };
+		C3F61B2E0BAC9464B7407D31 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C5458E2446FEECA8A40BBB3F /* AuctionFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuctionFilter.swift; sourceTree = "<group>"; };
+		C7C0421DBDC9F542AC459C4D /* DealScanScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealScanScreen.swift; sourceTree = "<group>"; };
+		C891AEAF552D1C3A58F7C6E6 /* Cinzel-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Cinzel-OFL.txt"; sourceTree = "<group>"; };
+		CB24A6EF8C0FC620DD186868 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CBC2F75A20B0595FAF0EEFC2 /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		CEF1F4B7BB532848C284C9A2 /* Houses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Houses.swift; sourceTree = "<group>"; };
+		CFE0B3EF79FE6DC8D613D596 /* DealAndMoneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DealAndMoneyTests.swift; sourceTree = "<group>"; };
+		D259989FFEA6E374A0481208 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		EECA41B3A6A9E37E4E9ACBEB /* Money+Items.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Money+Items.swift"; sourceTree = "<group>"; };
+		EFB04FC1BD6C35A8A0D39DEB /* AIParts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIParts.swift; sourceTree = "<group>"; };
+		FC4B99402C1F216E80A68526 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		FDB078CB4FB0F27C29F432C8 /* HousePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HousePicker.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FF7DFDC9FF3F8E38859EEE40 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBD7D4983656877D20BD8733 /* FirebaseCore in Frameworks */,
+				CF8E9610779691133ED799FA /* FirebaseAILogic in Frameworks */,
+				97FC40E97DFB6DFD915313B3 /* FirebaseAppCheck in Frameworks */,
+				6BF5C2131D40F0B3EEB1C0C4 /* FirebaseRemoteConfig in Frameworks */,
+				19F34086415CFA5A40CB2B33 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		134D078B8BF72436DA2AC56B /* AHForever */ = {
+			isa = PBXGroup;
+			children = (
+				33C807B6E0634F24CD1B0FB5 /* AHForever.entitlements */,
+				CB24A6EF8C0FC620DD186868 /* Info.plist */,
+				D6C263AF64C6FD2A72EFCA6E /* App */,
+				FB5AC1F2BACE431F14E9BEBE /* Data */,
+				E8121335BF988AB8AFB93D54 /* Design */,
+				FEFCD0CC5FEA030760B8670A /* Resources */,
+				E4E228D3A4B7F7073B3EF3E6 /* Screens */,
+			);
+			path = AHForever;
+			sourceTree = "<group>";
+		};
+		2634DDDAB1B1D94ACE812925 /* AHForeverTests */ = {
+			isa = PBXGroup;
+			children = (
+				07A27E9B8189AD70EE5DC041 /* AuctionFilterTests.swift */,
+				A74EA2094EB13C0C85BE0ACC /* CraftsTests.swift */,
+				69D10C5F13715F771D3FCFFA /* DataLoaderTests.swift */,
+				CFE0B3EF79FE6DC8D613D596 /* DealAndMoneyTests.swift */,
+				9FEF42B88786DAC2916976C4 /* Fixture.swift */,
+				4A166AC8B29C98F185BA0CDB /* Fixtures */,
+				7F63346349FCB31430933ECB /* HouseRegionTests.swift */,
+				73A6B18B361C5EBB0AAAB9DD /* ListsTests.swift */,
+				74EC5FFF4AA215A94205A30F /* MarketAITests.swift */,
+				C365F1018142AB2E0DAE6F6B /* MembershipTests.swift */,
+				4F65D41F4CC5F6774A930560 /* ModelDecodingTests.swift */,
+				7F6F586C6FB647523FC3D500 /* PriceAlertTests.swift */,
+				C10C557A7936D8357F798C63 /* RecentSearchTests.swift */,
+				19835EC422EC723DF8D371CF /* ResetTests.swift */,
+			);
+			path = AHForeverTests;
+			sourceTree = "<group>";
+		};
+		32BBE1B890943198E0E347DE = {
+			isa = PBXGroup;
+			children = (
+				32EE270429ECC65736F48EA2 /* AHForever.storekit */,
+				134D078B8BF72436DA2AC56B /* AHForever */,
+				2634DDDAB1B1D94ACE812925 /* AHForeverTests */,
+				6120ED35F3A4EFA20CAECB77 /* Auction House Forever */,
+				EFC9392519E8EA8C2F2B8E74 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5CC67C60C7F8D4D1B143EDA9 /* design */ = {
+			isa = PBXGroup;
+			children = (
+				4296B6F9615A5FDDA4408306 /* assets */,
+			);
+			path = design;
+			sourceTree = "<group>";
+		};
+		6002EA86F17C34FA427038F0 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				C891AEAF552D1C3A58F7C6E6 /* Cinzel-OFL.txt */,
+				6BF85868AAE8CFEEB82283F6 /* Cinzel-Variable.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		6120ED35F3A4EFA20CAECB77 /* Auction House Forever */ = {
+			isa = PBXGroup;
+			children = (
+				FC4B99402C1F216E80A68526 /* AppIcon.icon */,
+				689BF082816D739734E9E20F /* data */,
+				5CC67C60C7F8D4D1B143EDA9 /* design */,
+				DA425C2618B466746412522C /* public */,
+			);
+			name = "Auction House Forever";
+			path = ..;
+			sourceTree = "<group>";
+		};
+		689BF082816D739734E9E20F /* data */ = {
+			isa = PBXGroup;
+			children = (
+				543294A83AD9AB8A1820587E /* farm-drops.json */,
+				398DB6E51CD68A7BF67FF563 /* farms.json */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		D6C263AF64C6FD2A72EFCA6E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				555B0FB4CBB07B5919069D2B /* AHForeverApp.swift */,
+				54B7EAC78F7A34FA2C659CA7 /* AppModel.swift */,
+				9BD6FA2E324C432A43908CE3 /* FirebaseAIEngine.swift */,
+				23C3D6FDE3184A8101968A7E /* FirebaseSetup.swift */,
+				8B2E852F672093FFC6FD391D /* FirestoreFarmSource.swift */,
+				AA0BF3ED495010CAEFD9696F /* Membership.swift */,
+				25AAC443100118CEE6F48B02 /* PhoneAlertNotifier.swift */,
+				015EF8A14DC770E912D059B9 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DA425C2618B466746412522C /* public */ = {
+			isa = PBXGroup;
+			children = (
+				48B50AC7132168A15B63049C /* recipes.json */,
+			);
+			path = public;
+			sourceTree = "<group>";
+		};
+		E4E228D3A4B7F7073B3EF3E6 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				3ACDAF3251C8BF08201788AE /* AuctionsScreen.swift */,
+				C7C0421DBDC9F542AC459C4D /* DealScanScreen.swift */,
+				BCF18D50EF2FEDB03E5B45BA /* FarmScreens.swift */,
+				FDB078CB4FB0F27C29F432C8 /* HousePicker.swift */,
+				378E78C1E2F541F5C3308EEB /* ItemScreen.swift */,
+				0A59936D2BA298BC3AEC5293 /* MarketBriefScreen.swift */,
+				41E68FB7EDBA47FF2DCB0EB0 /* MoreScreens.swift */,
+				B54E112EDB32F5E77F4D7CEF /* ProfessionScreens.swift */,
+				24604E11112A01F27C2BE81F /* SearchAndWatchScreens.swift */,
+				929C5BF94C8D7B4B4A310C30 /* SearchFilters.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		E8121335BF988AB8AFB93D54 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				5968B1B1174CC84E0B65D88C /* AdBanner.swift */,
+				EFB04FC1BD6C35A8A0D39DEB /* AIParts.swift */,
+				A4043EC513C4E534198635EB /* Art.swift */,
+				C1652DD671E29BDAFC1F316C /* Controls.swift */,
+				50EE9E3DC4977F7816D870DA /* FarmArt.swift */,
+				D259989FFEA6E374A0481208 /* Haptics.swift */,
+				20702291AAF41EB98FB02DA8 /* ListParts.swift */,
+				EECA41B3A6A9E37E4E9ACBEB /* Money+Items.swift */,
+				75A8C46D10A14E5A75EAF7DE /* PaintedBackground.swift */,
+				2AE3397C11C17B61820AA9AE /* Panels.swift */,
+				8FD4FC93D50B385B3CA248BD /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		EFC9392519E8EA8C2F2B8E74 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4358A2E06064D06F7E17B095 /* AHForever.app */,
+				B372AF70976B0D609CA7852E /* AHForeverTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FB5AC1F2BACE431F14E9BEBE /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				C5458E2446FEECA8A40BBB3F /* AuctionFilter.swift */,
+				B093E50D371BC2C5F1B04F7C /* Crafts.swift */,
+				5371A3D431C60FC3274C09A6 /* DataLoader.swift */,
+				7E4C71D5D2697DF731D65BF4 /* DealFilter.swift */,
+				12A20099068048E912C84914 /* FarmFeedCache.swift */,
+				75C728F43036F7FE8C2CDAA9 /* Farms.swift */,
+				CEF1F4B7BB532848C284C9A2 /* Houses.swift */,
+				223ABCBAD8E836EA548B2F75 /* Lists.swift */,
+				5C7ECBFCDBB09530C37CCA2A /* MarketAI.swift */,
+				7703C32A9F6D291ADC49C32A /* Models.swift */,
+				CBC2F75A20B0595FAF0EEFC2 /* Money.swift */,
+				A10965147EEE27B5DA69A6C5 /* PriceAlerts.swift */,
+				1EE15CF884A8DB4CDA123674 /* PriceSeries.swift */,
+				4C019EAAE54BC0789E572D60 /* RecentSearches.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		FEFCD0CC5FEA030760B8670A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C3F61B2E0BAC9464B7407D31 /* Assets.xcassets */,
+				3F2F62F42B37E512FC947AF0 /* PrivacyInfo.xcprivacy */,
+				6002EA86F17C34FA427038F0 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		062D4F8B04F6FE76B56B3CFB /* AHForever */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 93621449BCE6AA2A49034210 /* Build configuration list for PBXNativeTarget "AHForever" */;
+			buildPhases = (
+				2AE1092F7522F3320DE0EE77 /* Sources */,
+				085F6934AC303565EC39E35A /* Resources */,
+				FF7DFDC9FF3F8E38859EEE40 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AHForever;
+			packageProductDependencies = (
+				8525BB378CB90E102D960697 /* FirebaseCore */,
+				75C49C37867D78A7AA6D2D61 /* FirebaseAILogic */,
+				577FE57371BDF6EC6CB5EDBB /* FirebaseAppCheck */,
+				862C80BD9BB9E576D07B54E4 /* FirebaseRemoteConfig */,
+				9EF76935A8380DA757983682 /* FirebaseFirestore */,
+			);
+			productName = AHForever;
+			productReference = 4358A2E06064D06F7E17B095 /* AHForever.app */;
+			productType = "com.apple.product-type.application";
+		};
+		70B68715DC5A995A9E0A8426 /* AHForeverTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C292780BC5A91098A31A73B0 /* Build configuration list for PBXNativeTarget "AHForeverTests" */;
+			buildPhases = (
+				F4231D19A57A839662608756 /* Sources */,
+				A6ED23709C290C0C91414049 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6B12AE042C66E3D785AC89EF /* PBXTargetDependency */,
+			);
+			name = AHForeverTests;
+			packageProductDependencies = (
+			);
+			productName = AHForeverTests;
+			productReference = B372AF70976B0D609CA7852E /* AHForeverTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BCF13259DA2F088A2C2A55B0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					062D4F8B04F6FE76B56B3CFB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 12A10A5DA87988830BEB3FE0 /* Build configuration list for PBXProject "AHForever" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 32BBE1B890943198E0E347DE;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EFC9392519E8EA8C2F2B8E74 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				062D4F8B04F6FE76B56B3CFB /* AHForever */,
+				70B68715DC5A995A9E0A8426 /* AHForeverTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		085F6934AC303565EC39E35A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE580B6705591A3B78B0FCEB /* AppIcon.icon in Resources */,
+				B24F3C6CF4879FE4067F5EE2 /* Assets.xcassets in Resources */,
+				68D43E0D007A739D039F218F /* Cinzel-OFL.txt in Resources */,
+				1BF8D963CA8DE1DB24AB042B /* Cinzel-Variable.ttf in Resources */,
+				628DC62D5EF9270412FEBF80 /* PrivacyInfo.xcprivacy in Resources */,
+				06B194FF2D5D99768D2E7366 /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6ED23709C290C0C91414049 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2062A9496E428BC6A9FF9F8D /* AHForever.storekit in Resources */,
+				488FC8BD2503635327830223 /* Fixtures in Resources */,
+				029AD44BDE01040C1FB3AEAA /* farm-drops.json in Resources */,
+				989F25BE6614C874FBC862F7 /* farms.json in Resources */,
+				E12A2BF4FE490051996BDD38 /* recipes.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AE1092F7522F3320DE0EE77 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6779AB01B810113C14A5EE55 /* AHForeverApp.swift in Sources */,
+				5933C1254028D453B571CC4D /* AIParts.swift in Sources */,
+				7A550E98A1E4592254B5E7EF /* AdBanner.swift in Sources */,
+				FFC37A955A6240F52A2A27A6 /* AppModel.swift in Sources */,
+				991BA6BC4600875AF821D81F /* Art.swift in Sources */,
+				C3AF95EDD1730DE75745C6E6 /* AuctionFilter.swift in Sources */,
+				7915427C3CC61E44647BDC85 /* AuctionsScreen.swift in Sources */,
+				0B73D788E8D62EF1345D9A51 /* Controls.swift in Sources */,
+				6A80317E20F197287FCDEEF4 /* Crafts.swift in Sources */,
+				F9F58EBEBE15E7FA412393EB /* DataLoader.swift in Sources */,
+				86E09BFAD52FA54ED34CEB1A /* DealFilter.swift in Sources */,
+				393DCEB8AAB313CA987D59CD /* DealScanScreen.swift in Sources */,
+				D0226F085621121CAC26EACC /* FarmArt.swift in Sources */,
+				7959BDAC5A205E925D32A65C /* FarmFeedCache.swift in Sources */,
+				7E1B3F2D2B6144262F628A8B /* FarmScreens.swift in Sources */,
+				791E8CD8166B413D7B82BB41 /* Farms.swift in Sources */,
+				58F5DA9069352C8888EDA204 /* FirebaseAIEngine.swift in Sources */,
+				82865593B893AD38D97A530A /* FirebaseSetup.swift in Sources */,
+				109E5DBA5028B3548638F53C /* FirestoreFarmSource.swift in Sources */,
+				E4D6377FFEC03E749C49F4C6 /* Haptics.swift in Sources */,
+				259C16445BFB8D8BF7B2B52D /* HousePicker.swift in Sources */,
+				7326625E07EC9ED47F91B988 /* Houses.swift in Sources */,
+				998FC12D18AD3B7AE49326DE /* ItemScreen.swift in Sources */,
+				BDA3ADD6A62373B947A22DA8 /* ListParts.swift in Sources */,
+				57135C668368C9934D1BC83A /* Lists.swift in Sources */,
+				5A1CD2F96C1D13A64678944D /* MarketAI.swift in Sources */,
+				8C26B0E17D59609C0761BF29 /* MarketBriefScreen.swift in Sources */,
+				B49C052EDBB7FE50823B8071 /* Membership.swift in Sources */,
+				48965E3286B2C1B24B91A899 /* Models.swift in Sources */,
+				D0D63312D4A86D165C6F141D /* Money+Items.swift in Sources */,
+				544E38982F06EA8CD53863E2 /* Money.swift in Sources */,
+				FCF1061567533F8F04B162FD /* MoreScreens.swift in Sources */,
+				C4252206952B37EA9B2F26A6 /* PaintedBackground.swift in Sources */,
+				0AD815EBAFBE0812C8505BFD /* Panels.swift in Sources */,
+				3EE960DFD7C92EC4F92640FE /* PhoneAlertNotifier.swift in Sources */,
+				ECDFE03E2B7F8ADA834B6C0C /* PriceAlerts.swift in Sources */,
+				08BA3013062681296893D2DE /* PriceSeries.swift in Sources */,
+				70C61D4A888601A118071396 /* ProfessionScreens.swift in Sources */,
+				4C2168BA31F3C0845E61D4B4 /* RecentSearches.swift in Sources */,
+				68A909D6BA099E21E8E31C85 /* RootView.swift in Sources */,
+				5A84885E1F13318EE9C9E222 /* SearchAndWatchScreens.swift in Sources */,
+				868E0F482DA148FA803CFF0D /* SearchFilters.swift in Sources */,
+				3F09416DC203BDDD55338746 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4231D19A57A839662608756 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71FD39BBA2A6BFE199D75824 /* AuctionFilterTests.swift in Sources */,
+				C1888BB3BEC631770F6445FE /* CraftsTests.swift in Sources */,
+				E195B38D143FA0F71EDDD71D /* DataLoaderTests.swift in Sources */,
+				42836A392CCD181BE2A55789 /* DealAndMoneyTests.swift in Sources */,
+				24B9CBA4583719EF333FA165 /* Fixture.swift in Sources */,
+				8FDE295BD5D03A750F1705C1 /* HouseRegionTests.swift in Sources */,
+				381291EA9D4286578E4B0804 /* ListsTests.swift in Sources */,
+				9AD71B4F22919FA14EA3DC2B /* MarketAITests.swift in Sources */,
+				37895F62CCF30FB516607C03 /* MembershipTests.swift in Sources */,
+				EB1618B13142695F9758ED82 /* ModelDecodingTests.swift in Sources */,
+				B1722B5D36CEE65341A602C2 /* PriceAlertTests.swift in Sources */,
+				5D57DFF18F87C8908E2F75C0 /* RecentSearchTests.swift in Sources */,
+				4375EFC041CB9DFCD307619B /* ResetTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6B12AE042C66E3D785AC89EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 062D4F8B04F6FE76B56B3CFB /* AHForever */;
+			targetProxy = 57BA3CEFB6DC7FA9A8ED0F25 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		471D9A18E23CC9B38E759F39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.ahforever.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AHForever.app/AHForever";
+			};
+			name = Debug;
+		};
+		48FE5C6B9FB0617ABD6C4B59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.ahforever.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AHForever.app/AHForever";
+			};
+			name = Release;
+		};
+		7738F658E120260DAE3173F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AHForever/AHForever.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AHForever/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.ahforever;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8F70A127B7805D1523444ADA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		938ECC28B8C07C990B1276F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AHForever/AHForever.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = AHForever/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tms.ahforever;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F1760B9377943531245A3A92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12A10A5DA87988830BEB3FE0 /* Build configuration list for PBXProject "AHForever" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1760B9377943531245A3A92 /* Debug */,
+				8F70A127B7805D1523444ADA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		93621449BCE6AA2A49034210 /* Build configuration list for PBXNativeTarget "AHForever" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7738F658E120260DAE3173F7 /* Debug */,
+				938ECC28B8C07C990B1276F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C292780BC5A91098A31A73B0 /* Build configuration list for PBXNativeTarget "AHForeverTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				471D9A18E23CC9B38E759F39 /* Debug */,
+				48FE5C6B9FB0617ABD6C4B59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 12.19.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		577FE57371BDF6EC6CB5EDBB /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		75C49C37867D78A7AA6D2D61 /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+		8525BB378CB90E102D960697 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		862C80BD9BB9E576D07B54E4 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		9EF76935A8380DA757983682 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2347D721BB9C3841EFDC877D /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BCF13259DA2F088A2C2A55B0 /* Project object */;
+}

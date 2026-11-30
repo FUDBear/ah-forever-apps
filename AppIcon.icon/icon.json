@@ -1,0 +1,185 @@
+{
+  "fill" : {
+    "automatic-gradient" : "srgb:1.00000,1.00000,1.00000,1.00000"
+  },
+  "groups" : [
+    {
+      "blur-material" : 0.5,
+      "layers" : [
+        {
+          "image-name" : "04-coins.png",
+          "name" : "04-coins",
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              5.731839603279809,
+              13.505735084877983
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    },
+    {
+      "blur-material" : 0.5,
+      "layers" : [
+        {
+          "image-name" : "03-balance-scale.png",
+          "name" : "03-balance-scale"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.2
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "02-gold-rim.png",
+          "name" : "02-gold-rim"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.4
+      }
+    },
+    {
+      "hidden" : true,
+      "layers" : [
+        {
+          "image-name" : "app-icon.png",
+          "name" : "app-icon"
+        }
+      ],
+      "name" : "New Icon",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "image-name" : "01-blue-crimson-enamel.png",
+          "name" : "01-blue-crimson-enamel"
+        },
+        {
+          "image-name" : "01-burgundy-enamel.png",
+          "name" : "01-burgundy-enamel"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "hidden" : true,
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "glass" : true,
+          "hidden" : true,
+          "image-name" : "gavel.png",
+          "name" : "gavel"
+        },
+        {
+          "glass" : true,
+          "hidden" : false,
+          "image-name" : "gavel-dark.png",
+          "name" : "gavel-dark",
+          "opacity" : 0.8
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "hidden" : true,
+      "layers" : [
+        {
+          "image-name" : "runes-and-stroke 2.png",
+          "name" : "runes-and-stroke 2"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    },
+    {
+      "hidden" : true,
+      "layers" : [
+        {
+          "hidden" : true,
+          "image-name" : "background.png",
+          "name" : "background"
+        },
+        {
+          "hidden" : true,
+          "image-name" : "background-curved.png",
+          "name" : "background-curved"
+        },
+        {
+          "hidden" : true,
+          "image-name" : "background-contour.png",
+          "name" : "background-contour"
+        },
+        {
+          "image-name" : "map-background.png",
+          "name" : "map-background"
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}

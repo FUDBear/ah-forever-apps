@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Forever AH Scout</title>
+<meta name="description" content="WoW Forever Auction House prices for every region: deals, vendor flips, reset candidates, rare finds, Craftsman's Writ costs and farm spots.">
+<meta name="theme-color" content="#120f0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AH Scout">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top" class="top"></header>
+
+<div id="notice" class="notice" hidden></div>
+<main id="view" aria-live="polite"></main>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#auctions" data-tab="auctions">
+    <span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13.6 3.2 5.2 5.2-2.1 2.1-5.2-5.2zM9.9 6.9l5.2 5.2-1.6 1.6-5.2-5.2zM7.2 9.6l5.2 5.2-2.1 2.1-5.2-5.2zM13.2 13.9l1.5-1.5 6.1 6.1a1.06 1.06 0 0 1-1.5 1.5zM3.5 19.5h9v2h-9z"/></svg></span>Auctions</a>
+  <a href="#tools" data-tab="tools">
+    <span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.4a1.55 1.55 0 1 0 0 3.1 1.55 1.55 0 0 0 0-3.1zM4 6h16a1 1 0 0 1 0 2H4a1 1 0 0 1 0-2zM11 8.8h2V18h-2zM7.9 18.7h8.2a1 1 0 0 1 1 1v1.2a1 1 0 0 1-1 1H7.9a1 1 0 0 1-1-1v-1.2a1 1 0 0 1 1-1zM5.3 8.4l3.95 6.35Q5.3 19.9 1.35 14.75zM5.3 10.45 3.3 13.7h4zM18.7 8.4l3.95 6.35q-3.95 5.15-7.9 0zM18.7 10.45l-2 3.25h4z"/></svg></span>Tools</a>
+  <a href="#settings" data-tab="settings">
+    <span class="ti"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.4L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.4L19.4 13ZM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z" transform="translate(-1 0)"/></svg></span>Settings</a>
+</nav>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheetTitle"></dialog>
+<dialog id="picker" class="sheet" aria-labelledby="pickerTitle"></dialog>
+<dialog id="info" class="sheet small" aria-labelledby="infoTitle"></dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

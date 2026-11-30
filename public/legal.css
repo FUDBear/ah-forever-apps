@@ -1,0 +1,24 @@
+/* The Terms of Service and Privacy Policy pages. Plain reading pages in the app's colors. */
+.legal-top {
+  position: sticky; top: 0; z-index: 5; padding: calc(10px + var(--safe-t)) 16px 10px;
+  background: #120f0bf2; border-bottom: 1px solid var(--line); backdrop-filter: blur(8px);
+}
+.legal-top nav { max-width: 720px; margin: 0 auto; display: flex; gap: 16px; align-items: center; font-size: 14px; }
+.legal-top .home { font: 800 16px/1 Cinzel, Georgia, serif; letter-spacing: .6px; color: var(--gold); text-decoration: none; margin-right: auto; }
+.legal-top a { color: var(--muted); text-decoration: none; }
+.legal-top a:hover, .legal-top a[aria-current="page"] { color: var(--gold); }
+body.legal { padding-bottom: 0; }
+body.legal::after { display: none; }
+.legal main { max-width: 720px; padding: 28px 20px 56px; font-size: 16px; line-height: 1.6; }
+.legal h1 { font: 800 30px/1.15 Cinzel, Georgia, serif; color: var(--gold); margin: 0 0 6px; letter-spacing: .5px; }
+.legal .updated { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+.legal h2 { font: 700 19px/1.3 Cinzel, Georgia, serif; color: var(--cream); margin: 34px 0 8px; }
+.legal h3 { font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--text); margin: 18px 0 4px; }
+.legal p, .legal li { color: #ded3ba; }
+.legal ul { padding-left: 22px; margin: 8px 0; }
+.legal li { margin: 5px 0; }
+.legal a { color: var(--gold); }
+.legal .short { background: var(--panel); border: 1px solid #e6c06540; border-radius: 14px; padding: 6px 18px 12px; margin: 0 0 8px; }
+.legal .short h2 { margin-top: 14px; }
+.legal footer { max-width: 720px; margin: 0 auto; padding: 18px 20px calc(28px + var(--safe-b)); border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
+.legal footer a { color: var(--muted); }

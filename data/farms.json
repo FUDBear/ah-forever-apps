@@ -1,0 +1,7044 @@
+{
+ "source": "WoW Forever Goldguide V1.5 (locations, mobs and item names only; map coordinates are estimates read off the guide's maps). Farms marked \"origin\": \"community video\" come from videos the owner supplied instead: place, creature and level only, with spawn areas from Wowhead and drop chances from the cmangos Classic database.",
+ "coordinateNote": "x/y are zone map percentages (0-100) estimated from cropped map images: 'rough' is near, 'guess' may be well off.",
+ "farms": [
+  {
+   "id": "durotar-p26",
+   "page": 26,
+   "title": "Cloth/Greens",
+   "category": "Cloth/Greens",
+   "level": 6,
+   "zone": "Durotar",
+   "faction": "Horde",
+   "rowArt": "farm-row-boarfolk",
+   "zoneArt": "farm-zone-durotar",
+   "areas": [
+    {
+     "desc": "hills south-west of Razor Hill, between Razor Hill and the Valley of Trials",
+     "x": 46,
+     "y": 49,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Razormane quilboar",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "plus raw coin and occasional greens"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning quilboar; strong XP/hr, early silver."
+  },
+  {
+   "id": "mulgore-p27",
+   "page": 27,
+   "title": "Cloth/Greens",
+   "category": "Cloth/Greens",
+   "level": 6,
+   "zone": "Mulgore",
+   "faction": "Horde",
+   "rowArt": "farm-row-dwarf-digger",
+   "zoneArt": "farm-zone-mulgore",
+   "areas": [
+    {
+     "desc": "west: Bael'dun Digsite, west of Bloodhoof Village under the western ridge",
+     "x": 32,
+     "y": 47,
+     "confidence": "rough"
+    },
+    {
+     "desc": "east: centaur camps east/north-east of Bloodhoof Village near the eastern hills",
+     "x": 56,
+     "y": 50,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "dwarves (Bael'dun Diggers/Appraisers )",
+     "inferred": true
+    },
+    {
+     "name": "centaurs (Galak centaurs )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "starter coin"
+    }
+   ],
+   "professions": [],
+   "notes": "Both spots fast-respawning; good XP and starter gold."
+  },
+  {
+   "id": "mulgore-p28",
+   "page": 28,
+   "title": "Cloth/Greens",
+   "category": "Cloth/Greens",
+   "level": 6,
+   "zone": "Mulgore",
+   "faction": "Horde",
+   "rowArt": "farm-row-hyena-pale",
+   "zoneArt": "farm-zone-mulgore",
+   "areas": [
+    {
+     "desc": "Palemane gnoll camps on the ridge just south of Bloodhoof Village, north of Red Cloud Mesa",
+     "x": 48,
+     "y": 67,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Palemane gnolls",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "plus greens"
+    }
+   ],
+   "professions": [],
+   "notes": "Very fast respawn; one of the best XP spots at this level."
+  },
+  {
+   "id": "mulgore-p29",
+   "page": 29,
+   "title": "Cloth/Greens",
+   "category": "Cloth/Greens",
+   "level": 9,
+   "zone": "Mulgore",
+   "faction": "Horde",
+   "rowArt": "farm-row-goblin-miner",
+   "zoneArt": "farm-zone-mulgore",
+   "areas": [
+    {
+     "desc": "cave in the eastern mountains north-east of Bloodhoof Village (Venture Co. Mine)",
+     "x": 61,
+     "y": 47,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Venture Co. goblins (Venture Co. Workers/Supervisors )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "plus greens"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning goblins inside a cave; follow-up to the lvl 6 Mulgore spots."
+  },
+  {
+   "id": "tirisfal-glades-p30",
+   "page": 30,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 7,
+   "zone": "Tirisfal Glades",
+   "faction": "Horde",
+   "rowArt": "farm-row-zealot-red",
+   "zoneArt": "farm-zone-tirisfal-glades",
+   "areas": [
+    {
+     "desc": "west: tower/structure near the west coast, west of Agamand Mills (yellow)",
+     "x": 31,
+     "y": 44,
+     "confidence": "rough"
+    },
+    {
+     "desc": "north: hills north of Brill, below Garren's Haunt (yellow)",
+     "x": 58,
+     "y": 39,
+     "confidence": "rough"
+    },
+    {
+     "desc": "east: structure east of Brill near the road toward the Plaguelands (red circle; likely Scarlet Crusade outpost)",
+     "x": 79,
+     "y": 58,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "humanoid/undead mobs (names not given)",
+     "inferred": false
+    },
+    {
+     "name": "Scarlet Crusade humanoids at the east site (inferred, low confidence)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth",
+     "vendor": null,
+     "note": "plus raw coin"
+    }
+   ],
+   "professions": [],
+   "notes": "Three fast-respawning humanoid/undead camps; east marker is red, others yellow (difference not explained)."
+  },
+  {
+   "id": "skyborne-starting-zone-wow-forever-custom-zone-official-name-not-shown-p31",
+   "page": 31,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 6,
+   "zone": "Skyborne starting zone (WoW Forever custom zone; official name not shown)",
+   "faction": "Skyborne race (starting zone)",
+   "rowArt": "farm-row-bandit-mask",
+   "zoneArt": "farm-zone-skyborne",
+   "areas": [
+    {
+     "desc": "north shore of the central inlet, just north-east of Shen'dar Village, south of Thendal Village",
+     "x": 52,
+     "y": 40,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Highlands Bandits",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "plus raw silver and BoEs"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning bandits for Skyborne characters; map landmarks: Thendal Village, Ruins of Ban'aethal, Shrine of Akir, Falaath Village, Valanaar."
+  },
+  {
+   "id": "skyborne-starting-zone-wow-forever-custom-zone-official-name-not-shown-p32",
+   "page": 32,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 9,
+   "zone": "Skyborne starting zone (WoW Forever custom zone; official name not shown)",
+   "faction": "Skyborne race (starting zone)",
+   "rowArt": "farm-row-zealot-wind",
+   "zoneArt": "farm-zone-skyborne",
+   "areas": [
+    {
+     "desc": "south-east corner of the zone, east of the swirl in the lake and north-east of Valanaar",
+     "x": 86,
+     "y": 77,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Al'Aketh humanoids",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "cloth (Linen Cloth)",
+     "vendor": null,
+     "note": "plus raw coin"
+    }
+   ],
+   "professions": [],
+   "notes": "Continue here after the page 31 bandit spot; many fast-respawning humanoids."
+  },
+  {
+   "id": "teldrassil-p33",
+   "page": 33,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 7,
+   "zone": "Teldrassil",
+   "faction": "Alliance",
+   "rowArt": "farm-row-bearfolk-pale",
+   "zoneArt": "farm-zone-teldrassil",
+   "areas": [
+    {
+     "desc": "furbolg cave in the hills west of Dolanaar (Ban'ethil Barrow Den)",
+     "x": 44,
+     "y": 60,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Gnarlpine furbolgs",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth",
+     "vendor": null,
+     "note": "plus many grey vendor items"
+    }
+   ],
+   "professions": [],
+   "notes": "Dense quest-mob cave with very fast respawn; best early Night Elf grind."
+  },
+  {
+   "id": "teldrassil-p34",
+   "page": 34,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 8,
+   "zone": "Teldrassil",
+   "faction": "Alliance",
+   "rowArt": "farm-row-harpy-red",
+   "zoneArt": "farm-zone-teldrassil",
+   "areas": [
+    {
+     "desc": "The Oracle Glade in north-west Teldrassil, spread along its western/southern part",
+     "x": 39,
+     "y": 32,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "harpies (Bloodfeather harpies )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth",
+     "vendor": null,
+     "note": "plus BoEs"
+    }
+   ],
+   "professions": [],
+   "notes": "Whole glade is fast-respawning harpies; good before leaving the zone."
+  },
+  {
+   "id": "darkshore-p35",
+   "page": 35,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 16,
+   "zone": "Darkshore",
+   "faction": "Alliance",
+   "rowArt": "farm-row-cultist-violet",
+   "zoneArt": "farm-zone-darkshore",
+   "areas": [
+    {
+     "desc": "tower south of the Ruins of Mathystra, north-east of Bashal'Aran (Tower of Althalaxx)",
+     "x": 55,
+     "y": 26,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Dark Strand humanoids",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "Linen Cloth",
+     "vendor": null
+    },
+    {
+     "name": "BoE greens",
+     "vendor": null,
+     "note": "plus raw gold"
+    }
+   ],
+   "professions": [],
+   "notes": "Tower packed with Dark Strand cultists."
+  },
+  {
+   "id": "darkshore-p36",
+   "page": 36,
+   "title": "RAW GOLD/CLOTH",
+   "category": "Raw Gold/Cloth",
+   "level": 16,
+   "zone": "Darkshore",
+   "faction": "Alliance",
+   "rowArt": "farm-row-cultist-staff",
+   "zoneArt": "farm-zone-darkshore",
+   "areas": [
+    {
+     "desc": "south of the Grove of the Ancients, west of the main road in southern Darkshore",
+     "x": 43,
+     "y": 86,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Twilight humanoids (Twilight's Hammer)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "Linen Cloth",
+     "vendor": null
+    },
+    {
+     "name": "BoE greens",
+     "vendor": null,
+     "note": "plus raw gold"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning Twilight humanoid camp."
+  },
+  {
+   "id": "dun-morogh-p37",
+   "page": 37,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 8,
+   "zone": "Dun Morogh",
+   "faction": "Alliance",
+   "rowArt": "farm-row-dwarf-dark",
+   "zoneArt": "farm-zone-dun-morogh",
+   "areas": [
+    {
+     "desc": "east of Gol'Bolar Quarry, south-west of Helm's Bed Lake near the southern mountains",
+     "x": 77,
+     "y": 59,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Dark Iron Spy",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth",
+     "vendor": null
+    },
+    {
+     "name": "bags",
+     "vendor": null,
+     "note": "small bags drop"
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Quest mobs, dense and very fast respawn; text says 'locations' but only one marker is visible."
+  },
+  {
+   "id": "durotar-p38",
+   "page": 38,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 8,
+   "zone": "Durotar",
+   "faction": "Horde",
+   "rowArt": "farm-row-orc-cultist",
+   "zoneArt": "farm-zone-durotar",
+   "areas": [
+    {
+     "desc": "cave in the hills north of Razor Hill, east of the main road (Dustwind Cave)",
+     "x": 53,
+     "y": 28,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "humanoids in cave (Burning Blade cultists )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth",
+     "vendor": null,
+     "note": "plus greens"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning humanoids in a cave; about 14k XP/hr."
+  },
+  {
+   "id": "the-barrens-p39",
+   "page": 39,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 14,
+   "zone": "The Barrens",
+   "faction": "Horde",
+   "rowArt": "farm-row-goblin-miner",
+   "zoneArt": "farm-zone-the-barrens",
+   "areas": [
+    {
+     "desc": "north of the Crossroads toward The Sludge Fen, east of the north road",
+     "x": 55,
+     "y": 13,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Venture Co. goblins",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth / Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    },
+    {
+     "name": "Waylaid Crate",
+     "vendor": null,
+     "note": "WoW Forever drop"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning, easy goblins; no outline on map, location taken from the player arrow."
+  },
+  {
+   "id": "the-barrens-p40",
+   "page": 40,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 14,
+   "zone": "The Barrens",
+   "faction": "Horde",
+   "rowArt": "farm-row-harpy-dark",
+   "zoneArt": "farm-zone-the-barrens",
+   "areas": [
+    {
+     "desc": "harpy roosts in the hills north-west of the Crossroads",
+     "x": 40,
+     "y": 18,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Witchwing harpies",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth / Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    },
+    {
+     "name": "Waylaid Crate",
+     "vendor": null,
+     "note": "WoW Forever drop"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning harpies; about 18k XP/hr."
+  },
+  {
+   "id": "westfall-p41",
+   "page": 41,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 14,
+   "zone": "Westfall",
+   "faction": "Alliance",
+   "rowArt": "farm-row-bandit-mask",
+   "zoneArt": "farm-zone-westfall",
+   "areas": [
+    {
+     "desc": "mine/cave entrance just north of Gold Coast Quarry on the west coast",
+     "x": 31,
+     "y": 45,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Defias humanoids",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth / Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "BoE items",
+     "vendor": null,
+     "note": "plus raw silver"
+    }
+   ],
+   "professions": [],
+   "notes": "Cave with very fast respawns, all humanoid (red outline)."
+  },
+  {
+   "id": "loch-modan-darkshore-the-barrens-north-duskwood-p42",
+   "page": 42,
+   "title": "Swiftthistle",
+   "category": "Herbalism",
+   "level": 13,
+   "zone": "Loch Modan; Darkshore; The Barrens (north); Duskwood",
+   "faction": "Both (zones by faction)",
+   "rowArt": "farm-row-herbs",
+   "zoneArt": "farm-zone-loch-modan",
+   "areas": [
+    {
+     "desc": "Loch Modan (Alliance, 13+), no map",
+     "x": null,
+     "y": null,
+     "confidence": "none"
+    },
+    {
+     "desc": "Darkshore (Alliance, 13+), no map",
+     "x": null,
+     "y": null,
+     "confidence": "none"
+    },
+    {
+     "desc": "northern Barrens (Horde), no map",
+     "x": null,
+     "y": null,
+     "confidence": "none"
+    },
+    {
+     "desc": "Duskwood (Alliance best zone, 20+ advised), no map",
+     "x": null,
+     "y": null,
+     "confidence": "none"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Swiftthistle",
+     "vendor": null,
+     "note": "no own node; 20-30% from Mageroyal, 35-40% from Briarthorn"
+    },
+    {
+     "name": "Mageroyal",
+     "vendor": null
+    },
+    {
+     "name": "Briarthorn",
+     "vendor": null
+    }
+   ],
+   "professions": [
+    "herbalism"
+   ],
+   "notes": "Used for Swiftness Potion and Thistle Tea; stays valuable long-term."
+  },
+  {
+   "id": "silverpine-forest-p43",
+   "page": 43,
+   "title": "Cloth & BoE",
+   "category": "Cloth & BoE",
+   "level": 16,
+   "zone": "Silverpine Forest",
+   "faction": "Horde",
+   "rowArt": "farm-row-hyena-rot",
+   "zoneArt": "farm-zone-silverpine-forest",
+   "areas": [
+    {
+     "desc": "Fenris Isle in the lake, north-east of The Sepulcher",
+     "x": 67,
+     "y": 29,
+     "confidence": "rough"
+    },
+    {
+     "desc": "just south of Ambermill, east of the main road",
+     "x": 62,
+     "y": 68,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Rot Hide gnolls on Fenris Isle",
+     "inferred": true
+    },
+    {
+     "name": "Dalaran mages near Ambermill",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth / Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "BoE greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Two dense humanoid spots with fast respawn."
+  },
+  {
+   "id": "redridge-mountains-p44",
+   "page": 44,
+   "title": "Quest Items + Mats",
+   "category": "Quest Items + Mats",
+   "level": 16,
+   "zone": "Redridge Mountains",
+   "faction": "Alliance",
+   "rowArt": "farm-row-condor",
+   "zoneArt": "farm-zone-redridge-mountains",
+   "areas": [
+    {
+     "desc": "hills north of Lake Everstill, north-east of Lakeshire",
+     "x": 43,
+     "y": 37,
+     "confidence": "rough"
+    },
+    {
+     "desc": "hills south of Lake Everstill, south-west of Stonewatch Keep",
+     "x": 55,
+     "y": 70,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Dire Condor",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Tough Condor Meat",
+     "vendor": 78,
+     "note": "best earner; quest + cooking item; 35.3% drop; stack 10"
+    },
+    {
+     "name": "Small Egg",
+     "vendor": null
+    },
+    {
+     "name": "Light Feather",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Condors respawn fairly quickly; meat sells to quest-doers and cooks."
+  },
+  {
+   "id": "wetlands-p45",
+   "page": 45,
+   "title": "Cloth + Greens",
+   "category": "Cloth + Greens",
+   "level": 19,
+   "zone": "Wetlands",
+   "faction": "Alliance (implied by zone; no faction logo)",
+   "rowArt": "farm-row-hyena-brown",
+   "zoneArt": "farm-zone-wetlands",
+   "areas": [
+    {
+     "desc": "small pools by the river north-east of Dun Algaz, east of Whelgar's Excavation Site",
+     "x": 61,
+     "y": 60,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "gnolls (Mosshide gnolls )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Linen Cloth / Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Primarily an XP spot due to very fast respawn; modest gold."
+  },
+  {
+   "id": "the-barrens-p46",
+   "page": 46,
+   "title": "Cloth + Greens",
+   "category": "Cloth + Greens",
+   "level": 20,
+   "zone": "The Barrens",
+   "faction": "Horde",
+   "rowArt": "farm-row-dwarf-digger",
+   "zoneArt": "farm-zone-the-barrens",
+   "areas": [
+    {
+     "desc": "Bael Modan, south of Camp Taurajo and north-east of Razorfen Kraul/Downs",
+     "x": 49,
+     "y": 84,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Bael'dun dwarves",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Fast-respawning dwarves."
+  },
+  {
+   "id": "wetlands-p47",
+   "page": 47,
+   "title": "Materials + Pet",
+   "category": "Materials + Pet",
+   "level": 24,
+   "zone": "Wetlands",
+   "faction": null,
+   "rowArt": "farm-row-whelp-red",
+   "zoneArt": "farm-zone-wetlands",
+   "areas": [
+    {
+     "desc": "open ground east of the river, north-east of Dun Algaz",
+     "x": 62,
+     "y": 47,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "whelplings (Crimson Whelp )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Small Flame Sac",
+     "vendor": null
+    },
+    {
+     "name": "Sharp Claw",
+     "vendor": null
+    },
+    {
+     "name": "Large Fang",
+     "vendor": null
+    },
+    {
+     "name": "Tiny Crimson Whelpling",
+     "vendor": null,
+     "note": "rare pet drop"
+    }
+   ],
+   "professions": [],
+   "notes": "Income depends on selling mats on the AH; pet is the jackpot."
+  },
+  {
+   "id": "duskwood-p48",
+   "page": 48,
+   "title": "Raw Gold + Skinning",
+   "category": "Raw Gold + Skinning",
+   "level": 24,
+   "zone": "Duskwood",
+   "faction": null,
+   "rowArt": "farm-row-wolf-black",
+   "zoneArt": "farm-zone-duskwood",
+   "areas": [
+    {
+     "desc": "along the road and fields just south of The Twilight Grove",
+     "x": 52,
+     "y": 52,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "wolves (names not given)",
+     "inferred": false
+    },
+    {
+     "name": "foxes (names not given)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "leather/hides (skinning)",
+     "vendor": null
+    },
+    {
+     "name": "grey vendor items",
+     "vendor": null,
+     "note": "said to vendor well"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Dense beasts for skinning plus valuable grey drops."
+  },
+  {
+   "id": "hillsbrad-foothills-p49",
+   "page": 49,
+   "title": "Cloth & Greens",
+   "category": "Cloth & Greens",
+   "level": 26,
+   "zone": "Hillsbrad Foothills",
+   "faction": null,
+   "rowArt": "farm-row-hyena-spotted",
+   "zoneArt": "farm-zone-hillsbrad-foothills",
+   "areas": [
+    {
+     "desc": "farm east of Southshore across the river (Nethander Stead), north-west of Dun Garok",
+     "x": 63,
+     "y": 61,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Mudsnout gnolls",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Wool Cloth / Silk Cloth",
+     "vendor": null
+    },
+    {
+     "name": "greens",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Dense, fast respawn; treasure chests also spawn here."
+  },
+  {
+   "id": "thousand-needles-p50",
+   "page": 50,
+   "title": "Raw Gold Hyperspawn",
+   "category": "Raw Gold",
+   "level": 28,
+   "zone": "Thousand Needles",
+   "faction": null,
+   "rowArt": "farm-row-harpy-blue",
+   "zoneArt": "farm-zone-thousand-needles",
+   "areas": [
+    {
+     "desc": "below the cliffs west of Freewind Post",
+     "x": 36,
+     "y": 49,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "harpies (Screeching harpies (inferred, low confidence))",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Vibrant Plume",
+     "vendor": 825,
+     "note": "white vendor item"
+    },
+    {
+     "name": "Silk Cloth",
+     "vendor": null
+    },
+    {
+     "name": "Wool Cloth",
+     "vendor": null
+    },
+    {
+     "name": "vendor trash",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Harpies respawn faster than you can kill them; not skinnable; good XP too."
+  },
+  {
+   "id": "duskwood-p51",
+   "page": 51,
+   "title": "Raw Gold/Mining",
+   "category": "Raw Gold/Mining",
+   "level": 28,
+   "zone": "Duskwood",
+   "faction": null,
+   "rowArt": "farm-row-ogre",
+   "zoneArt": "farm-zone-duskwood",
+   "areas": [
+    {
+     "desc": "ogre cave/area in the southern hills, south-east of Raven Hill (Vul'Gol Ogre Mound)",
+     "x": 34,
+     "y": 76,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "ogres (Splinter Fist ogres )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Wool Cloth / Silk Cloth",
+     "vendor": null
+    },
+    {
+     "name": "ore from nearby veins",
+     "vendor": null,
+     "note": "types not stated"
+    }
+   ],
+   "professions": [
+    "mining"
+   ],
+   "notes": "Many chest spawn points; fast mining-vein respawns inside and outside the cave."
+  },
+  {
+   "id": "stranglethorn-vale-p52",
+   "page": 52,
+   "title": "Skinning + Trash = Gold",
+   "category": "Skinning + Vendor Trash",
+   "level": 30,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-tiger",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "loop through northern STV around the north-west side of Lake Nazferiti, toward Nesingwary's Expedition",
+     "x": 35,
+     "y": 15,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "beasts (tigers, panthers, raptors )",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Bristly Whisker",
+     "vendor": 733,
+     "note": "grey; stack 10"
+    },
+    {
+     "name": "leather (skinning)",
+     "vendor": null
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Every beast skinnable; pairs well with Nesingwary quests."
+  },
+  {
+   "id": "stranglethorn-vale-p53",
+   "page": 53,
+   "title": "RAW GOLD HEAVEN",
+   "category": "Raw Gold",
+   "level": 30,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-basilisk",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "coastal strip north of Grom'gol Base Camp, west of Lake Nazferiti",
+     "x": 27,
+     "y": 20,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Crystal Spine Basilisk",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Intact Basilisk Spine",
+     "vendor": 320
+    },
+    {
+     "name": "Squishy Basilisk Eye",
+     "vendor": 676
+    },
+    {
+     "name": "Curved Basilisk Claw",
+     "vendor": 376
+    },
+    {
+     "name": "Large Basilisk Tail",
+     "vendor": 713
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Basilisks respawn very fast; vendor drops are the main income."
+  },
+  {
+   "id": "stranglethorn-vale-p54",
+   "page": 54,
+   "title": "BLUE PEARL",
+   "category": "Quest Item",
+   "level": 30,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-clam",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "in the water of The Vile Reef, west of Grom'gol Base Camp",
+     "x": 26,
+     "y": 25,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Giant Clam (lootable object)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Blue Pearl",
+     "vendor": 50,
+     "note": "quest item for Blasted Lands; sells well on AH"
+    }
+   ],
+   "professions": [],
+   "notes": "Underwater clams; elite mobs nearby."
+  },
+  {
+   "id": "arathi-highlands-p57",
+   "page": 57,
+   "title": "Formula + Cloth",
+   "category": "Formula + Cloth",
+   "level": 30,
+   "zone": "Arathi Highlands",
+   "faction": null,
+   "rowArt": "farm-row-troll-green",
+   "zoneArt": "farm-zone-arathi-highlands",
+   "areas": [
+    {
+     "desc": "Witherbark Village in south-east Arathi Highlands",
+     "x": 68,
+     "y": 69,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Witherbark trolls (all types)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Gloves - Skinning",
+     "vendor": null,
+     "note": "main target, drops from any Witherbark mob"
+    },
+    {
+     "name": "cloth (humanoid drops)",
+     "vendor": null,
+     "note": "plus raw gold"
+    }
+   ],
+   "professions": [],
+   "notes": "Quest-linked mobs respawn fast."
+  },
+  {
+   "id": "arathi-highlands-p58",
+   "page": 58,
+   "title": "Low lvl Quest items + Materials",
+   "category": "Quest items + Materials",
+   "level": 35,
+   "zone": "Arathi Highlands",
+   "faction": null,
+   "rowArt": "farm-row-water-elemental",
+   "zoneArt": "farm-zone-arathi-highlands",
+   "areas": [
+    {
+     "desc": "stone circle in north-west (Circle of West Binding)",
+     "x": 25,
+     "y": 30,
+     "confidence": "rough"
+    },
+    {
+     "desc": "stone circle north-east (Circle of East Binding)",
+     "x": 66,
+     "y": 29,
+     "confidence": "rough"
+    },
+    {
+     "desc": "stone circle just south of Refuge Pointe (Circle of Inner Binding)",
+     "x": 51,
+     "y": 50,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "elementals at the stone circles",
+     "inferred": false
+    },
+    {
+     "name": "Cresting Exile",
+     "inferred": true
+    },
+    {
+     "name": "Rumbling Exile",
+     "inferred": true
+    },
+    {
+     "name": "Thundering Exile",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of the Exile quest items",
+     "vendor": null,
+     "note": "for the warrior quest 'Essence Of The Exile'; sell to warriors"
+    },
+    {
+     "name": "elemental materials + grey items",
+     "vendor": null,
+     "note": "decent vendor value"
+    }
+   ],
+   "professions": [],
+   "notes": "Any class can loot the quest items without the quest."
+  },
+  {
+   "id": "swamp-of-sorrows-p59",
+   "page": 59,
+   "title": "Raw Gold Paradise",
+   "category": "Raw Gold",
+   "level": 35,
+   "zone": "Swamp of Sorrows",
+   "faction": null,
+   "rowArt": "farm-row-jaguar",
+   "zoneArt": "farm-zone-swamp-of-sorrows",
+   "areas": [
+    {
+     "desc": "jaguar spawns spread through central/western swamp around and west of Stonard",
+     "x": 42,
+     "y": 40,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Swamp Jaguar",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Long Soft Tail",
+     "vendor": 800,
+     "note": "guide says over 8s; drops on almost every kill"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Very high drop rate of vendor item."
+  },
+  {
+   "id": "badlands-p60",
+   "page": 60,
+   "title": "Raw Gold Paradise",
+   "category": "Raw Gold",
+   "level": 37,
+   "zone": "Badlands",
+   "faction": null,
+   "rowArt": "farm-row-rock-elemental",
+   "zoneArt": "farm-zone-badlands",
+   "areas": [
+    {
+     "desc": "yellow area (lvl 37+): north-west Badlands near the mountains",
+     "x": 25,
+     "y": 22,
+     "confidence": "guess"
+    },
+    {
+     "desc": "red area (lvl 40+): near Dustbelch Grotto in the south-west",
+     "x": 12,
+     "y": 58,
+     "confidence": "guess"
+    },
+    {
+     "desc": "red area (lvl 40+): ridge east of Dustbelch Grotto in the south",
+     "x": 32,
+     "y": 64,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "rock elementals",
+     "inferred": false
+    },
+    {
+     "name": "Lesser Rock Elemental",
+     "inferred": true
+    },
+    {
+     "name": "Rock Elemental",
+     "inferred": true
+    },
+    {
+     "name": "Greater Rock Elemental",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "grey trash items",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [],
+   "notes": "Author made about 10g/hour while levelling with no competition."
+  },
+  {
+   "id": "riverglades-wow-forever-custom-zone-p61",
+   "page": 61,
+   "title": "RAW GOLD",
+   "category": "Raw Gold",
+   "level": 37,
+   "zone": "Riverglades (WoW Forever custom zone)",
+   "faction": null,
+   "rowArt": "farm-row-lion",
+   "zoneArt": "farm-zone-riverglades",
+   "areas": [
+    {
+     "desc": "open field just south/south-east of Rog'mar, east of Sunnyglade",
+     "x": 55,
+     "y": 45,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Wildplains Patriarch",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Soft Bushy Tail",
+     "vendor": null,
+     "note": "vendor"
+    },
+    {
+     "name": "Bristly Whisker",
+     "vendor": null,
+     "note": "vendor"
+    },
+    {
+     "name": "Long Soft Tail",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Fast spawns; custom zone so coordinates are a pure guess."
+  },
+  {
+   "id": "riverglades-wow-forever-custom-zone-p62",
+   "page": 62,
+   "title": "RAW GOLD",
+   "category": "Raw Gold",
+   "level": 37,
+   "zone": "Riverglades (WoW Forever custom zone)",
+   "faction": null,
+   "rowArt": "farm-row-wolf-grey",
+   "zoneArt": "farm-zone-riverglades",
+   "areas": [
+    {
+     "desc": "island/peninsula around Farholde Keep, across the river east of Wheeler's Grange",
+     "x": 65,
+     "y": 50,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "wolves",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Soft Bushy Tail",
+     "vendor": null,
+     "note": "vendor"
+    },
+    {
+     "name": "Thick Furry Mane",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [
+    "skinning (likely)"
+   ],
+   "notes": "Fast-spawning wolves; custom zone so coordinates are a pure guess."
+  },
+  {
+   "id": "stranglethorn-vale-p63",
+   "page": 63,
+   "title": "Fused Wiring",
+   "category": "Material",
+   "level": 37,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-shredder",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "Venture Co. goblin camp just east of Lake Nazferiti, north of Mosh'Ogg Ogre Mound",
+     "x": 43,
+     "y": 19,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Venture Co. Shredder",
+     "inferred": false
+    },
+    {
+     "name": "Venture Co. goblins",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Fused Wiring",
+     "vendor": null,
+     "note": "Engineering mat (repair bots, jumper cables); from Shredders"
+    }
+   ],
+   "professions": [],
+   "notes": "Target the Shredders specifically."
+  },
+  {
+   "id": "badlands-p64",
+   "page": 64,
+   "title": "Material Farm",
+   "category": "Material",
+   "level": 40,
+   "zone": "Badlands",
+   "faction": null,
+   "rowArt": "farm-row-whelp-black",
+   "zoneArt": "farm-zone-badlands",
+   "areas": [
+    {
+     "desc": "north end of Lethlor Ravine",
+     "x": 75,
+     "y": 35,
+     "confidence": "rough"
+    },
+    {
+     "desc": "south end of Lethlor Ravine",
+     "x": 75,
+     "y": 62,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "whelps",
+     "inferred": false
+    },
+    {
+     "name": "Scalding Whelp",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Small Flame Sac",
+     "vendor": null,
+     "note": "for Fire Protection Potion; best when others are raiding Molten Core"
+    }
+   ],
+   "professions": [],
+   "notes": "Value depends on Molten Core demand."
+  },
+  {
+   "id": "tanaris-p65",
+   "page": 65,
+   "title": "Raw Gold",
+   "category": "Raw Gold",
+   "level": 42,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-turtle",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "east coast beach strip south of Steamwheedle Port, north of Lost Rigger Cove",
+     "x": 69,
+     "y": 33,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "beach turtles",
+     "inferred": false
+    },
+    {
+     "name": "Giant Surf Glider",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Speckled Shell Fragment",
+     "vendor": 903,
+     "note": "grey, main gold source"
+    },
+    {
+     "name": "fished crates",
+     "vendor": null,
+     "note": "fish the coast for crates alongside"
+    }
+   ],
+   "professions": [
+    "fishing (recommended)"
+   ],
+   "notes": "Combine turtle killing with fishing crates."
+  },
+  {
+   "id": "tanaris-p66",
+   "page": 66,
+   "title": "Raw Gold/Items",
+   "category": "Raw Gold/Items",
+   "level": 42,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-bandit-desert",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "Wastewander camps south-east of Gadgetzan, north-west of the Caverns of Time",
+     "x": 60,
+     "y": 37,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Wastewander humanoids",
+     "inferred": false
+    },
+    {
+     "name": "Wastewander Bandit",
+     "inferred": true
+    },
+    {
+     "name": "Wastewander Thief",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Mageweave Cloth",
+     "vendor": null
+    },
+    {
+     "name": "Wastewander Water Pouch",
+     "vendor": null,
+     "note": "for a repeatable quest used to power level alts"
+    }
+   ],
+   "professions": [],
+   "notes": "Quest item sells to levelers."
+  },
+  {
+   "id": "stranglethorn-vale-p67",
+   "page": 67,
+   "title": "Raw Gold + Mats",
+   "category": "Raw Gold + Materials",
+   "level": 43,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-serpentfolk-teal",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "small coastal cove/peninsula on the west coast just north of Booty Bay",
+     "x": 27,
+     "y": 68,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "unnamed fast-spawning mobs (naga per page 80)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Golden Pearl",
+     "vendor": null,
+     "note": "chance from clams"
+    },
+    {
+     "name": "chests",
+     "vendor": null,
+     "note": "a couple of chest spawns at location"
+    }
+   ],
+   "professions": [],
+   "notes": "Very fast spawns; same spot as page 80."
+  },
+  {
+   "id": "feralas-p68",
+   "page": 68,
+   "title": "Raw Gold Farm",
+   "category": "Raw Gold",
+   "level": 45,
+   "zone": "Feralas",
+   "faction": null,
+   "rowArt": "farm-row-hippogryph",
+   "zoneArt": "farm-zone-feralas",
+   "areas": [
+    {
+     "desc": "roaming loop in the southern High Wilderness, south-west of its label",
+     "x": 57,
+     "y": 68,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Frayfeather Stagwing",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "grey trash items",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [],
+   "notes": "Easy kills, very fast spawns."
+  },
+  {
+   "id": "blasted-lands-p69",
+   "page": 69,
+   "title": "Raw Gold | Skinning Quest Items",
+   "category": "Raw Gold + Skinning + Quest items",
+   "level": 45,
+   "zone": "Blasted Lands",
+   "faction": null,
+   "rowArt": "farm-row-boar",
+   "zoneArt": "farm-zone-blasted-lands",
+   "areas": [
+    {
+     "desc": "northern Blasted Lands between Dreadmaul Hold and Nethergarde Keep, down toward the centre",
+     "x": 48,
+     "y": 25,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Blasted Lands beasts",
+     "inferred": false
+    },
+    {
+     "name": "Ashmane Boar",
+     "inferred": true
+    },
+    {
+     "name": "Snickerfang Hyena",
+     "inferred": true
+    },
+    {
+     "name": "Scorpok Stinger",
+     "inferred": true
+    },
+    {
+     "name": "Redstone Basilisk",
+     "inferred": true
+    },
+    {
+     "name": "vultures",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Blasted Boar Lung",
+     "vendor": null,
+     "note": "repeatable quest item (+25 stat consumables)"
+    },
+    {
+     "name": "Vulture Gizzard",
+     "vendor": null,
+     "note": "repeatable quest item"
+    },
+    {
+     "name": "Scorpok Pincer",
+     "vendor": null,
+     "note": "repeatable quest item"
+    },
+    {
+     "name": "Snickerfang Jowl",
+     "vendor": null,
+     "note": "repeatable quest item"
+    },
+    {
+     "name": "Basilisk Brain",
+     "vendor": null,
+     "note": "repeatable quest item"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Quest items sell well; greys and skinning add raw gold."
+  },
+  {
+   "id": "feralas-p70",
+   "page": 70,
+   "title": "Raw Gold | Skinning",
+   "category": "Raw Gold + Skinning",
+   "level": 48,
+   "zone": "Feralas",
+   "faction": null,
+   "rowArt": "farm-row-gorilla",
+   "zoneArt": "farm-zone-feralas",
+   "areas": [
+    {
+     "desc": "around The Twin Colossals in north-west Feralas, north-east of Feathermoon Stronghold",
+     "x": 46,
+     "y": 22,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "gorillas",
+     "inferred": false
+    },
+    {
+     "name": "bears",
+     "inferred": false
+    },
+    {
+     "name": "Groddoc Ape",
+     "inferred": true
+    },
+    {
+     "name": "Ironfur Bear",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "assorted grey items",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Lots of different greys."
+  },
+  {
+   "id": "the-hinterlands-p71",
+   "page": 71,
+   "title": "Raw Gold + Materials",
+   "category": "Raw Gold + Materials",
+   "level": 45,
+   "zone": "The Hinterlands",
+   "faction": null,
+   "rowArt": "farm-row-troll-green",
+   "zoneArt": "farm-zone-the-hinterlands",
+   "areas": [
+    {
+     "desc": "troll camp in the west (possibly Zun'watha)",
+     "x": 23,
+     "y": 62,
+     "confidence": "guess"
+    },
+    {
+     "desc": "The Altar of Zul",
+     "x": 49,
+     "y": 68,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "trolls",
+     "inferred": false
+    },
+    {
+     "name": "Witherbark trolls",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Wildvine",
+     "vendor": null
+    },
+    {
+     "name": "Mageweave Cloth",
+     "vendor": null
+    },
+    {
+     "name": "Flask of Mojo",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Greys and greens give steady raw gold."
+  },
+  {
+   "id": "tanaris-p72",
+   "page": 72,
+   "title": "Raw Gold + Materials",
+   "category": "Raw Gold + Materials",
+   "level": 45,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-firebird",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "bone pile just south of Gadgetzan",
+     "x": 52,
+     "y": 36,
+     "confidence": "rough"
+    },
+    {
+     "desc": "bone pile on the north edge of Abyssal Sands",
+     "x": 46,
+     "y": 39,
+     "confidence": "rough"
+    },
+    {
+     "desc": "bone pile south of the Abyssal Sands label",
+     "x": 49,
+     "y": 46,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Fire Roc",
+     "inferred": false
+    },
+    {
+     "name": "hyenas",
+     "inferred": false
+    },
+    {
+     "name": "Blisterpaw Hyena",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Giant Egg",
+     "vendor": null,
+     "note": "cooking mat"
+    },
+    {
+     "name": "grey items",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [],
+   "notes": "High spawn rate, good for AoE."
+  },
+  {
+   "id": "un-goro-crater-p73",
+   "page": 73,
+   "title": "Raw Gold + Skinning",
+   "category": "Raw Gold + Skinning",
+   "level": 50,
+   "zone": "Un'Goro Crater",
+   "faction": null,
+   "rowArt": "farm-row-raptor",
+   "zoneArt": "farm-zone-un-goro-crater",
+   "areas": [
+    {
+     "desc": "area south-east of Fire Plume Ridge",
+     "x": 61,
+     "y": 66,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Ravasaur raptors",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Pristine Raptor Skull",
+     "vendor": 900
+    },
+    {
+     "name": "Elder Raptor Feathers",
+     "vendor": 1658,
+     "note": "guide writes 'Elder Raptor Feather'"
+    },
+    {
+     "name": "Tribal Raptor Feathers",
+     "vendor": 800
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "High-value vendor drops."
+  },
+  {
+   "id": "eastern-plaguelands-p74",
+   "page": 74,
+   "title": "Raw Gold + Skinning",
+   "category": "Raw Gold + Skinning",
+   "level": 52,
+   "zone": "Eastern Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-bat",
+   "zoneArt": "farm-zone-eastern-plaguelands",
+   "areas": [
+    {
+     "desc": "broad band across southern EPL from the west edge past Darrowshire to beyond Corin's Crossing",
+     "x": 45,
+     "y": 70,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "all beasts",
+     "inferred": false
+    },
+    {
+     "name": "bats (priority)",
+     "inferred": false
+    },
+    {
+     "name": "Plaguebat",
+     "inferred": true
+    },
+    {
+     "name": "Noxious Plaguebat",
+     "inferred": true
+    },
+    {
+     "name": "Plaguehound",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Bat Eye",
+     "vendor": 2000,
+     "note": "or sell on AH for Darkmoon Faire"
+    },
+    {
+     "name": "grey items",
+     "vendor": null,
+     "note": "vendor"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Bats give the best vendor value."
+  },
+  {
+   "id": "silithus-p75",
+   "page": 75,
+   "title": "Raw Gold + Skinning",
+   "category": "Raw Gold + Skinning",
+   "level": 53,
+   "zone": "Silithus",
+   "faction": null,
+   "rowArt": "farm-row-scorpion",
+   "zoneArt": "farm-zone-silithus",
+   "areas": [
+    {
+     "desc": "scorpion spawns west/north-west of Cenarion Hold",
+     "x": 33,
+     "y": 32,
+     "confidence": "rough"
+    },
+    {
+     "desc": "large area north and east of Cenarion Hold toward Staghelm Point",
+     "x": 57,
+     "y": 32,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "scorpions lvl 54-55",
+     "inferred": false
+    },
+    {
+     "name": "Stonelash Scorpid",
+     "inferred": true
+    },
+    {
+     "name": "Stonelash Pincer",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Glowing Scorpid Blood",
+     "vendor": 2000
+    },
+    {
+     "name": "Huge Venom Sac",
+     "vendor": 1500,
+     "note": "guide misspells it"
+    },
+    {
+     "name": "Rugged Leather",
+     "vendor": null,
+     "note": "skinning"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "One of the author's favourite raw gold farms."
+  },
+  {
+   "id": "wetlands-p79",
+   "page": 79,
+   "title": "Wetlands Pearls",
+   "category": "Material (Iridescent Pearl)",
+   "level": 20,
+   "zone": "Wetlands",
+   "faction": null,
+   "rowArt": "farm-row-fishfolk",
+   "zoneArt": "farm-zone-wetlands",
+   "areas": [
+    {
+     "desc": "North spot (lvl 20): coastal marsh north of Menethil Harbor",
+     "x": 15,
+     "y": 42,
+     "confidence": "rough"
+    },
+    {
+     "desc": "South spot (lvl 25): coast south-west of Menethil Harbor",
+     "x": 9,
+     "y": 70,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Bluegill murlocs (inferred, north spot)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Iridescent Pearl",
+     "vendor": 750,
+     "note": "from clams; used in new BoP Leatherworking crafts"
+    }
+   ],
+   "professions": [],
+   "notes": "Value mostly during levelling phase."
+  },
+  {
+   "id": "stranglethorn-vale-p80",
+   "page": 80,
+   "title": "STV Pearls",
+   "category": "Material (pearls)",
+   "level": 43,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-serpentfolk-teal",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "same cove north of Booty Bay as page 67",
+     "x": 27,
+     "y": 68,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Naga",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "pearls from clams",
+     "vendor": null
+    },
+    {
+     "name": "chests",
+     "vendor": null,
+     "note": "chest spawns in area"
+    }
+   ],
+   "professions": [],
+   "notes": "Hyperspawning naga."
+  },
+  {
+   "id": "eastern-plaguelands-p83",
+   "page": 83,
+   "title": "Essence of Water Locations",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Eastern Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-water-murky",
+   "zoneArt": "farm-zone-eastern-plaguelands",
+   "areas": [
+    {
+     "desc": "Lake Mereldar, south of Corin's Crossing",
+     "x": 59,
+     "y": 72,
+     "confidence": "rough"
+    },
+    {
+     "desc": "small lake well north-west of Corin's Crossing",
+     "x": 45,
+     "y": 45,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "water mobs in the lakes (not named)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Water",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Most mobs are underwater. Level not stated; 55 is the item level."
+  },
+  {
+   "id": "felwood-p84",
+   "page": 84,
+   "title": "Essence of Water Locations",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Felwood",
+   "faction": null,
+   "rowArt": "farm-row-water-toxic",
+   "zoneArt": "farm-zone-felwood",
+   "areas": [
+    {
+     "desc": "Irontree Woods in northern Felwood",
+     "x": 50,
+     "y": 22,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "not named",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Water",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Higher-level mobs, no swimming, but popular so expect competition. Level not stated."
+  },
+  {
+   "id": "un-goro-crater-p86",
+   "page": 86,
+   "title": "Essence of Fire Locations",
+   "category": "Essence",
+   "level": 53,
+   "zone": "Un'Goro Crater",
+   "faction": null,
+   "rowArt": "farm-row-fire-elemental",
+   "zoneArt": "farm-zone-un-goro-crater",
+   "areas": [
+    {
+     "desc": "Fire Plume Ridge in the centre of the crater",
+     "x": 50,
+     "y": 48,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "mobs lvl 53-56",
+     "inferred": false
+    },
+    {
+     "name": "Living Blaze",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Fire",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Author's preferred fire essence spot."
+  },
+  {
+   "id": "felwood-p87",
+   "page": 87,
+   "title": "Essence of Fire Locations",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Felwood",
+   "faction": null,
+   "rowArt": "farm-row-fire-green",
+   "zoneArt": "farm-zone-felwood",
+   "areas": [
+    {
+     "desc": "crater area just north of Bloodvenom Falls, south-west of Irontree Woods (Shatter Scar Vale area)",
+     "x": 41,
+     "y": 40,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "not named",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Fire",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Lower drop chance than Un'Goro; backup spot. Level not stated."
+  },
+  {
+   "id": "silithus-p90",
+   "page": 90,
+   "title": "Essence of Air/Earth Location",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Silithus",
+   "faction": null,
+   "rowArt": "farm-row-air-elemental",
+   "zoneArt": "farm-zone-silithus",
+   "areas": [
+    {
+     "desc": "yellow (Earth): central-north area in north-west Silithus",
+     "x": 27,
+     "y": 20,
+     "confidence": "guess"
+    },
+    {
+     "desc": "red (Air): strip to the west/south-west",
+     "x": 18,
+     "y": 30,
+     "confidence": "guess"
+    },
+    {
+     "desc": "red (Air): area to the east",
+     "x": 38,
+     "y": 20,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "elementals",
+     "inferred": false
+    },
+    {
+     "name": "Dust Stormer (inferred, air)",
+     "inferred": false
+    },
+    {
+     "name": "Desert Rumbler (inferred, earth)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Air",
+     "vendor": 400,
+     "note": "red areas"
+    },
+    {
+     "name": "Essence of Earth",
+     "vendor": 400,
+     "note": "yellow area"
+    }
+   ],
+   "professions": [],
+   "notes": "High drop chance, decent spawn rate. Level not stated."
+  },
+  {
+   "id": "felwood-p92",
+   "page": 92,
+   "title": "Living Essence Location",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Felwood",
+   "faction": null,
+   "rowArt": "farm-row-treant",
+   "zoneArt": "farm-zone-felwood",
+   "areas": [
+    {
+     "desc": "area north-east of Irontree Woods, west of Felpaw Village (plus inside the nearby cave)",
+     "x": 56,
+     "y": 18,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "not named",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Living Essence",
+     "vendor": 500
+    }
+   ],
+   "professions": [],
+   "notes": "Dire Maul is a much better source so price is lower. Level not stated."
+  },
+  {
+   "id": "winterspring-p94",
+   "page": 94,
+   "title": "Essence Of Undeath Location",
+   "category": "Essence",
+   "level": 55,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-ghost",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Lake Kel'Theril, south-west of Everlook",
+     "x": 54,
+     "y": 44,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "undead on and around the lake",
+     "inferred": false
+    },
+    {
+     "name": "Suffering Highborne",
+     "inferred": true
+    },
+    {
+     "name": "Anguished Highborne",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Essence of Undeath",
+     "vendor": 1000,
+     "note": "value drops once Stratholme is farmed"
+    }
+   ],
+   "professions": [],
+   "notes": "Best early in the server's life. Level not stated."
+  },
+  {
+   "id": "silithus-p95",
+   "page": 95,
+   "title": "Sandworm Meat Location",
+   "category": "Material (cooking)",
+   "level": 55,
+   "zone": "Silithus",
+   "faction": null,
+   "rowArt": "farm-row-sandworm",
+   "zoneArt": "farm-zone-silithus",
+   "areas": [
+    {
+     "desc": "worm spawns across northern Silithus, both west and north-east of Cenarion Hold",
+     "x": 52,
+     "y": 28,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "any worm in Silithus",
+     "inferred": false
+    },
+    {
+     "name": "Dredge Striker",
+     "inferred": true
+    },
+    {
+     "name": "Dredge Crusher",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Sandworm Meat",
+     "vendor": null,
+     "note": "for Smoked Desert Dumplings (raid food)"
+    }
+   ],
+   "professions": [],
+   "notes": "Author prefers the northern worms. Level not stated."
+  },
+  {
+   "id": "winterspring-p96",
+   "page": 96,
+   "title": "Winterfall Furbolgs: Firewater & Winterfall E'ko",
+   "category": "Material/Consumable",
+   "level": 55,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-bearfolk-white",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Winterfall Village, east of Everlook",
+     "x": 67,
+     "y": 36,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Winterfall furbolgs",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Winterfall Firewater",
+     "vendor": null
+    },
+    {
+     "name": "Winterfall E'ko",
+     "vendor": null,
+     "note": "for Juju buffs"
+    },
+    {
+     "name": "cloth and BoE items",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Level not stated."
+  },
+  {
+   "id": "western-plaguelands-p97",
+   "page": 97,
+   "title": "Ironweb Spider Silk",
+   "category": "Material",
+   "level": 52,
+   "zone": "Western Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-spider",
+   "zoneArt": "farm-zone-western-plaguelands",
+   "areas": [
+    {
+     "desc": "spider spawns in the hills north of the Ruins of Andorhal, plus around Andorhal",
+     "x": 45,
+     "y": 50,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "spiders",
+     "inferred": false
+    },
+    {
+     "name": "Carrion Lurker",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Ironweb Spider Silk",
+     "vendor": null,
+     "note": "Tailoring/Leatherworking mat; high drop chance"
+    }
+   ],
+   "professions": [],
+   "notes": "Spiders throughout the zone. Level not stated (zone ~51-58)."
+  },
+  {
+   "id": "the-hinterlands-p98",
+   "page": 98,
+   "title": "Ghost Mushroom Location",
+   "category": "Herbalism",
+   "level": 47,
+   "zone": "The Hinterlands",
+   "faction": null,
+   "rowArt": "farm-row-ooze-green",
+   "zoneArt": "farm-zone-the-hinterlands",
+   "areas": [
+    {
+     "desc": "Skulk Rock cave beside the river",
+     "x": 56,
+     "y": 41,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "oozes lvl 47+",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Ghost Mushroom",
+     "vendor": null,
+     "note": "many spawn points in the cave"
+    }
+   ],
+   "professions": [
+    "herbalism (required)"
+   ],
+   "notes": "Cave with oozes; level taken from the oozes."
+  },
+  {
+   "id": "the-hinterlands-p99",
+   "page": 99,
+   "title": "Wildvine Location",
+   "category": "Material",
+   "level": 45,
+   "zone": "The Hinterlands",
+   "faction": null,
+   "rowArt": "farm-row-troll-dark",
+   "zoneArt": "farm-zone-the-hinterlands",
+   "areas": [
+    {
+     "desc": "troll camp in the far west (possibly Zun'watha)",
+     "x": 23,
+     "y": 62,
+     "confidence": "guess"
+    },
+    {
+     "desc": "small troll camp west-north-west of the Altar of Zul",
+     "x": 30,
+     "y": 60,
+     "confidence": "guess"
+    },
+    {
+     "desc": "The Altar of Zul",
+     "x": 49,
+     "y": 68,
+     "confidence": "rough"
+    },
+    {
+     "desc": "Jintha'Alor (elites; better at 60)",
+     "x": 63,
+     "y": 74,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "trolls",
+     "inferred": false
+    },
+    {
+     "name": "Vilebranch trolls at Jintha'Alor",
+     "inferred": true
+    },
+    {
+     "name": "Witherbark trolls",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Wildvine",
+     "vendor": 5,
+     "note": "for Dreamweaver set and Green Lens"
+    }
+   ],
+   "professions": [],
+   "notes": "Level not stated; usable while levelling, Jintha'Alor elites at 60."
+  },
+  {
+   "id": "feralas-p100",
+   "page": 100,
+   "title": "Golden Pearl Location",
+   "category": "Material",
+   "level": 44,
+   "zone": "Feralas",
+   "faction": null,
+   "rowArt": "farm-row-serpentfolk-pale",
+   "zoneArt": "farm-zone-feralas",
+   "areas": [
+    {
+     "desc": "cave on the northern part of the Isle of Dread, south of Feathermoon Stronghold",
+     "x": 26,
+     "y": 66,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "naga around lvl 44",
+     "inferred": false
+    },
+    {
+     "name": "Slitherblade naga",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Golden Pearl",
+     "vendor": 10000,
+     "note": "from clams, very low drop chance"
+    }
+   ],
+   "professions": [],
+   "notes": "Fast spawning, easy naga. Level taken from mob level."
+  },
+  {
+   "id": "felwood-p101",
+   "page": 101,
+   "title": "Felcloth Locations (Felwood)",
+   "category": "CLOTH/FELCLOTH",
+   "level": null,
+   "suggestedLevel": 50,
+   "zone": "Felwood",
+   "faction": null,
+   "rowArt": "farm-row-satyr-green",
+   "zoneArt": "farm-zone-felwood",
+   "areas": [
+    {
+     "desc": "Satyr camp in the north-west, west of Irontree Woods (yellow; best drop rate, most contested)",
+     "x": 41,
+     "y": 17,
+     "confidence": "rough"
+    },
+    {
+     "desc": "Jaedenar, west side of the zone south of Bloodvenom Falls (red)",
+     "x": 38,
+     "y": 60,
+     "confidence": "rough"
+    },
+    {
+     "desc": "Small camp south of Jaedenar, west of the Emerald Sanctuary (red)",
+     "x": 41,
+     "y": 85,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Jadefire satyrs (inferred: Jadefire Rogue, Jadefire Felsworn, Jadefire Shadowstalker, Jadefire Hellcaller)",
+     "inferred": false
+    },
+    {
+     "name": "Jaedenar Shadow Council cultists (inferred: Jaedenar Cultist, Jaedenar Adept, Jaedenar Darkweaver)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Felcloth",
+     "vendor": 2000,
+     "note": "sell price 20s each per tooltip"
+    },
+    {
+     "name": "Runecloth",
+     "vendor": null,
+     "note": "some red-area mobs drop Mageweave Cloth instead of Runecloth"
+    },
+    {
+     "name": "Mageweave Cloth",
+     "vendor": null,
+     "note": "from some red-area mobs"
+    }
+   ],
+   "professions": [],
+   "notes": "Yellow area has highest Felcloth rate but heavy competition; red areas are alternatives."
+  },
+  {
+   "id": "azshara-p102",
+   "page": 102,
+   "title": "Felcloth Locations (Azshara)",
+   "category": "CLOTH/FELCLOTH",
+   "level": null,
+   "suggestedLevel": 50,
+   "zone": "Azshara",
+   "faction": null,
+   "rowArt": "farm-row-satyr-pale",
+   "zoneArt": "farm-zone-azshara",
+   "areas": [
+    {
+     "desc": "Open ground just south-east of the Thalassian Base Camp, between the base camp and a ridge with elite/skull markers to the south",
+     "x": 40,
+     "y": 55,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Satyrs/felcloth-dropping mobs relocated by the server (names not given)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Felcloth",
+     "vendor": 2000
+    }
+   ],
+   "professions": [],
+   "notes": "WoW Forever moved the Azshara felcloth mobs out of the original camps into this area; good spawn rate."
+  },
+  {
+   "id": "deadwind-pass-p107",
+   "page": 107,
+   "title": "Enchanting Formulas - Enchant Bracer: Superior Strength",
+   "category": "ENCHANTING FORMULAS",
+   "level": null,
+   "suggestedLevel": 60,
+   "zone": "Deadwind Pass",
+   "faction": null,
+   "rowArt": "farm-row-ogre-twin",
+   "zoneArt": "farm-zone-deadwind-pass",
+   "areas": [
+    {
+     "desc": "The Vice, the ogre valley east of Karazhan",
+     "x": 59,
+     "y": 69,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Deadwind Warlock",
+     "inferred": false
+    },
+    {
+     "name": "Deadwind Brute",
+     "inferred": true
+    },
+    {
+     "name": "Deadwind Mauler",
+     "inferred": true
+    },
+    {
+     "name": "Deadwind Ogre Mage",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Bracer - Superior Strength",
+     "vendor": 6000,
+     "note": "Deadwind Warlock only, 1.10% drop; requires Enchanting 295"
+    },
+    {
+     "name": "Runecloth",
+     "vendor": null,
+     "note": "from all mobs in the area"
+    },
+    {
+     "name": "Random BoE blues/epics",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Kill everything in the valley, not just the warlocks; formula in high demand."
+  },
+  {
+   "id": "winterspring-p108",
+   "page": 108,
+   "title": "Enchanting Formulas - Enchant Weapon: Icy Chill",
+   "category": "ENCHANTING FORMULAS",
+   "level": null,
+   "suggestedLevel": 58,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-ghost",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Lake Kel'Theril, the lake south-east of Starfall Village; circle the whole lake",
+     "x": 55,
+     "y": 43,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Anguished Highborne",
+     "inferred": false
+    },
+    {
+     "name": "Highborne Lichling",
+     "inferred": true
+    },
+    {
+     "name": "Highborne Apparition",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Weapon - Icy Chill",
+     "vendor": 5000,
+     "note": "from Anguished Highborne; requires Enchanting 285"
+    },
+    {
+     "name": "Essence of Undeath",
+     "vendor": null,
+     "note": "also from Anguished Highborne"
+    },
+    {
+     "name": "Chests",
+     "vendor": null,
+     "note": "3 linked chest spawns inside the marked ring, respawn often"
+    }
+   ],
+   "professions": [],
+   "notes": "Varied loot plus three frequently respawning chest spots around the lake."
+  },
+  {
+   "id": "the-hinterlands-p109",
+   "page": 109,
+   "title": "Enchanting Formulas - Enchant Bracer: Greater Intellect",
+   "category": "ENCHANTING FORMULAS",
+   "level": null,
+   "suggestedLevel": 50,
+   "zone": "The Hinterlands",
+   "faction": null,
+   "rowArt": "farm-row-troll-dark",
+   "zoneArt": "farm-zone-the-hinterlands",
+   "areas": [
+    {
+     "desc": "Jintha'Alor troll city in the south of the zone",
+     "x": 63,
+     "y": 73,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Vilebranch Shadowcaster",
+     "inferred": false
+    },
+    {
+     "name": "Vilebranch Berserker",
+     "inferred": true
+    },
+    {
+     "name": "Vilebranch Witch Doctor",
+     "inferred": true
+    },
+    {
+     "name": "Vilebranch Scalper",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Bracer - Greater Intellect",
+     "vendor": 3000,
+     "note": "Vilebranch Shadowcaster only, 1.32% drop; requires Enchanting 255"
+    },
+    {
+     "name": "Mageweave Cloth",
+     "vendor": null,
+     "note": "high drop rate from all trolls"
+    },
+    {
+     "name": "Wildvine",
+     "vendor": null,
+     "note": "chance from the trolls"
+    },
+    {
+     "name": "Chests",
+     "vendor": null,
+     "note": "many chest spawns around Jintha'Alor"
+    }
+   ],
+   "professions": [],
+   "notes": "Kill all trolls for cloth and Wildvine; plenty of chest spawns."
+  },
+  {
+   "id": "western-plaguelands-p110",
+   "page": 110,
+   "title": "Enchanting Formulas - Enchant Weapon: Crusader",
+   "category": "ENCHANTING FORMULAS",
+   "level": null,
+   "suggestedLevel": 58,
+   "zone": "Western Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-mage-red",
+   "zoneArt": "farm-zone-western-plaguelands",
+   "areas": [
+    {
+     "desc": "Small spot in the hills south-east of Hearthglen, west of the river along the eastern border",
+     "x": 57,
+     "y": 24,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Scarlet Spellbinder",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Weapon - Crusader",
+     "vendor": 7500,
+     "note": "Scarlet Spellbinder, 0.43% drop; requires Enchanting 300"
+    }
+   ],
+   "professions": [],
+   "notes": "Very few spawns at this camp; low drop rate; worth camping early before others start."
+  },
+  {
+   "id": "mount-hyjal-p111",
+   "page": 111,
+   "title": "New Recipe - Transmute Legionite",
+   "category": "RECIPE",
+   "level": null,
+   "suggestedLevel": 60,
+   "zone": "Mount Hyjal",
+   "faction": null,
+   "rowArt": "farm-row-demon-guard",
+   "zoneArt": "farm-zone-mount-hyjal",
+   "areas": [
+    {
+     "desc": "Hills north of Dae'gun, between Cradle of Tranquility (west) and Summit of Eternity (east)",
+     "x": 50,
+     "y": 35,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Felguard Sentinel",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Recipe: Transmute Legionite",
+     "vendor": 12500,
+     "note": "new WoW Forever alchemy recipe, tradeable; 1.89% drop; requires Alchemy 275"
+    }
+   ],
+   "professions": [],
+   "notes": "Mount Hyjal is a WoW Forever zone, so coordinates are only relative to the guide's map."
+  },
+  {
+   "id": "eastern-plaguelands-p112",
+   "page": 112,
+   "title": "Miscellaneous Farms - Larval Acid",
+   "category": "MISC",
+   "level": null,
+   "suggestedLevel": 55,
+   "zone": "Eastern Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-grub",
+   "zoneArt": "farm-zone-eastern-plaguelands",
+   "areas": [
+    {
+     "desc": "Worm mobs throughout the whole zone (no specific area marked)",
+     "x": null,
+     "y": null,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Larval worms (Carrion Grub, Carrion Devourer - inferred)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Larval Acid",
+     "vendor": 4000,
+     "note": "needed for Hide of the Wild and later AQ nature resistance gear"
+    },
+    {
+     "name": "Hide of the Wild",
+     "vendor": 20889,
+     "note": "crafted cloak shown for context, not a drop"
+    }
+   ],
+   "professions": [],
+   "notes": "Demand high from launch because Dire Maul is in phase 1."
+  },
+  {
+   "id": "un-goro-crater-p113",
+   "page": 113,
+   "title": "Miscellaneous Farms - Un'Goro Oozes",
+   "category": "MISC",
+   "level": null,
+   "suggestedLevel": 52,
+   "zone": "Un'Goro Crater",
+   "faction": null,
+   "rowArt": "farm-row-ooze-red",
+   "zoneArt": "farm-zone-un-goro-crater",
+   "areas": [
+    {
+     "desc": "U-shaped band wrapping around the west, south and east sides of Fire Plume Ridge",
+     "x": 50,
+     "y": 56,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Ooze mobs (Primal Ooze, Glutinous Ooze - inferred)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Pattern: Devilsaur Leggings",
+     "vendor": 7500,
+     "note": "sell to AH; requires Leatherworking 300 (Tribal)"
+    },
+    {
+     "name": "Oozing Bag",
+     "vendor": null,
+     "note": "container for the Disgusting Oozeling pet"
+    }
+   ],
+   "professions": [],
+   "notes": "Kill all oozes in the ring around the volcano."
+  },
+  {
+   "id": "un-goro-crater-p114",
+   "page": 114,
+   "title": "Miscellaneous Farms - Devilsaur Gauntlets pattern (vendor)",
+   "category": "VENDOR PATTERN",
+   "level": null,
+   "zone": "Un'Goro Crater",
+   "faction": null,
+   "rowArt": "farm-row-gauntlets",
+   "zoneArt": "farm-zone-un-goro-crater",
+   "areas": [
+    {
+     "desc": "Nergal, vendor at Marshal's Refuge in the north of the crater",
+     "x": 43,
+     "y": 8,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Pattern: Devilsaur Gauntlets",
+     "vendor": null,
+     "note": "limited-supply vendor pattern on a restock timer; buy and resell"
+    },
+    {
+     "name": "Pattern: Devilsaur Leggings",
+     "vendor": 7500,
+     "note": "tooltip shown; Devilsaur Leggings sell 2g57s9c"
+    }
+   ],
+   "professions": [],
+   "notes": "Buy limited vendor patterns whenever they restock."
+  },
+  {
+   "id": "winterspring-p115",
+   "page": 115,
+   "title": "Miscellaneous Farms - Runecloth Bag pattern (vendor)",
+   "category": "VENDOR PATTERN",
+   "level": null,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-bag",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Qia, vendor in Everlook",
+     "x": 61,
+     "y": 38,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Pattern: Runecloth Bag",
+     "vendor": 3000,
+     "note": "limited vendor pattern; requires Tailoring 260"
+    },
+    {
+     "name": "Runecloth Bag",
+     "vendor": 5000,
+     "note": "14-slot bag; Bolt of Runecloth x5, Rugged Leather x2, Rune Thread"
+    }
+   ],
+   "professions": [],
+   "notes": "Camp the vendor early and buy every copy to resell."
+  },
+  {
+   "id": "shadowfang-keep-p117",
+   "page": 117,
+   "title": "Shadowfang Keep",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Shadowfang Keep",
+   "faction": null,
+   "rowArt": "farm-row-wolfman",
+   "zoneArt": "farm-zone-shadowfang-keep",
+   "areas": [
+    {
+     "desc": "Dungeon",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Shadowfang",
+     "vendor": 2883,
+     "note": "lvl 19 twink BoE"
+    },
+    {
+     "name": "Assassin's Blade",
+     "vendor": 2883,
+     "note": "lvl 19 twink BoE"
+    },
+    {
+     "name": "Necrology Robes",
+     "vendor": null
+    },
+    {
+     "name": "Gloomshroud Armor",
+     "vendor": null,
+     "note": "listed as 'Gloomshroud'"
+    }
+   ],
+   "professions": [],
+   "notes": "Gold mainly from rare blue BoEs for the 19 twink bracket; greens are worth less in this version."
+  },
+  {
+   "id": "wailing-caverns-p118",
+   "page": 118,
+   "title": "Wailing Caverns",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Wailing Caverns",
+   "faction": null,
+   "rowArt": "farm-row-raptor-purple",
+   "zoneArt": "farm-zone-wailing-caverns",
+   "areas": [
+    {
+     "desc": "Dungeon",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Perfect Deviate Scale",
+     "vendor": null,
+     "note": "from skinning"
+    },
+    {
+     "name": "Deviate Scale Belt",
+     "vendor": 658,
+     "note": "leatherworking craft"
+    },
+    {
+     "name": "Gloves of the Fang",
+     "vendor": 374,
+     "note": "blue BoE"
+    }
+   ],
+   "professions": [
+    "skinning",
+    "leatherworking",
+    "enchanting"
+   ],
+   "notes": "Easy, fast run; best paired with skinning/LW and disenchanting."
+  },
+  {
+   "id": "scarlet-monastery-p119",
+   "page": 119,
+   "title": "Scarlet Monastery",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Scarlet Monastery",
+   "faction": null,
+   "rowArt": "farm-row-zealot-red",
+   "zoneArt": "farm-zone-scarlet-monastery",
+   "areas": [
+    {
+     "desc": "Dungeon (Graveyard easiest, Cathedral best for mass pulls)",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Silk Cloth",
+     "vendor": null,
+     "note": "steady income"
+    },
+    {
+     "name": "Fight Club",
+     "vendor": 12252,
+     "note": "blue BoE"
+    },
+    {
+     "name": "The Butcher",
+     "vendor": 5929,
+     "note": "lvl 29 twink BoE"
+    }
+   ],
+   "professions": [
+    "enchanting"
+   ],
+   "notes": "Steady gold from silk and disenchanting; many blue BoEs and rare collectibles."
+  },
+  {
+   "id": "zul-farrak-p120",
+   "page": 120,
+   "title": "Zul'Farrak",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Zul'Farrak",
+   "faction": null,
+   "rowArt": "farm-row-troll-sand",
+   "zoneArt": "farm-zone-zul-farrak",
+   "areas": [
+    {
+     "desc": "Dungeon, graveyard pulls",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Mageweave Cloth",
+     "vendor": 250
+    },
+    {
+     "name": "Heavy Mageweave Bandage",
+     "vendor": 600,
+     "note": "craft and vendor when mageweave price is low (First Aid 175)"
+    },
+    {
+     "name": "BoE gear / transmogs",
+     "vendor": null
+    }
+   ],
+   "professions": [
+    "first aid"
+   ],
+   "notes": "Graveyard runs still workable at smaller scale after AoE nerfs; tanks preferred; lots of vendor gold."
+  },
+  {
+   "id": "maraudon-p121",
+   "page": 121,
+   "title": "Maraudon",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Maraudon",
+   "faction": null,
+   "rowArt": "farm-row-sandworm",
+   "zoneArt": "farm-zone-maraudon",
+   "areas": [
+    {
+     "desc": "Inner Maraudon via the Scepter of Celebras shortcut",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Deep Borer",
+     "inferred": false
+    },
+    {
+     "name": "Stolid Snapjaw",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Ghost Mushroom",
+     "vendor": null,
+     "note": "herb"
+    },
+    {
+     "name": "Blindweed",
+     "vendor": null,
+     "note": "herb"
+    },
+    {
+     "name": "Mithril Ore",
+     "vendor": null,
+     "note": "ore"
+    },
+    {
+     "name": "Turtle leather (Thick Leather etc.)",
+     "vendor": null,
+     "note": "from skinning the turtles"
+    }
+   ],
+   "professions": [
+    "skinning",
+    "herbalism",
+    "mining"
+   ],
+   "notes": "AoE pulls of borers and turtles in Inner Maraudon; requires Scepter of Celebras."
+  },
+  {
+   "id": "stratholme-p122",
+   "page": 122,
+   "title": "Stratholme",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Stratholme",
+   "faction": null,
+   "rowArt": "farm-row-skeleton",
+   "zoneArt": "farm-zone-stratholme",
+   "areas": [
+    {
+     "desc": "Dungeon; easy route is pulling the start of both the Live and Undead sides",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Runecloth",
+     "vendor": null,
+     "note": "humanoids"
+    },
+    {
+     "name": "Righteous Orb",
+     "vendor": null,
+     "note": "Live side"
+    },
+    {
+     "name": "Essence of Undeath",
+     "vendor": null,
+     "note": "Undead side"
+    },
+    {
+     "name": "BoE gear and recipes",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "AoE farm with large mob packs; raw gold and greys add steady income."
+  },
+  {
+   "id": "dire-maul-p123",
+   "page": 123,
+   "title": "Dire Maul East Jump Runs",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Dire Maul",
+   "faction": null,
+   "rowArt": "farm-row-lasher",
+   "zoneArt": "farm-zone-dire-maul",
+   "areas": [
+    {
+     "desc": "Dire Maul East",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Alzzin the Wildshaper",
+     "inferred": false
+    },
+    {
+     "name": "Lashers (inferred: Whip Lasher, Death Lash)",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Thorium Ore",
+     "vendor": null,
+     "note": "2-3 Rich Thorium Veins past Alzzin"
+    },
+    {
+     "name": "Arcane Crystal",
+     "vendor": null,
+     "note": "chance from thorium"
+    },
+    {
+     "name": "Gems",
+     "vendor": null,
+     "note": "from veins"
+    },
+    {
+     "name": "Dreamfoil",
+     "vendor": null,
+     "note": "herb"
+    },
+    {
+     "name": "Gromsblood",
+     "vendor": null,
+     "note": "herb"
+    },
+    {
+     "name": "Ghost Mushroom",
+     "vendor": null,
+     "note": "herb"
+    }
+   ],
+   "professions": [
+    "mining",
+    "herbalism"
+   ],
+   "notes": "Skip trash, kill key bosses, gather herbs/ore; AoE lashers after the jump."
+  },
+  {
+   "id": "tanaris-p125",
+   "page": 125,
+   "title": "Crate Fishing (Tanaris)",
+   "category": "FISHING",
+   "level": 20,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-crate",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "Eastern coastline south of Steamwheedle Port down toward the pirate cove north of the Caverns of Time (also north of the port per text)",
+     "x": 69,
+     "y": 32,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Ironbound Trunk / Heavy iron crate (guide calls them Ironbound & Heavy Iron Crates)",
+     "vendor": null,
+     "note": "from Floating Wreckage and Steamwheedle Debris pools"
+    },
+    {
+     "name": "Bolt of Mageweave",
+     "vendor": null,
+     "note": "crate content"
+    },
+    {
+     "name": "Iron Bar",
+     "vendor": null,
+     "note": "crate content"
+    },
+    {
+     "name": "Mithril Bar",
+     "vendor": null,
+     "note": "crate content"
+    },
+    {
+     "name": "Green items",
+     "vendor": null,
+     "note": "vendor for a few gold"
+    }
+   ],
+   "professions": [
+    "fishing"
+   ],
+   "notes": "Needs 205 effective skill to cast, 300 to avoid escapes; fish only debris/wreckage pools; shore mobs are neutral. Covers pages 125-129."
+  },
+  {
+   "id": "the-barrens-p130",
+   "page": 130,
+   "title": "Deviate Fish",
+   "category": "FISHING",
+   "level": null,
+   "suggestedLevel": 15,
+   "zone": "The Barrens",
+   "faction": null,
+   "rowArt": "farm-row-fish-oasis",
+   "zoneArt": "farm-zone-the-barrens",
+   "areas": [
+    {
+     "desc": "Forgotten Pools, north-west of the Crossroads",
+     "x": 45,
+     "y": 23,
+     "confidence": "rough"
+    },
+    {
+     "desc": "Lushwater Oasis by Wailing Caverns",
+     "x": 46,
+     "y": 38,
+     "confidence": "rough"
+    },
+    {
+     "desc": "Stagnant Oasis, south-east of the Crossroads",
+     "x": 55,
+     "y": 43,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Deviate Fish",
+     "vendor": 4,
+     "note": "fishing skill 50+, no misses at 150"
+    },
+    {
+     "name": "Savory Deviate Delight",
+     "vendor": 5,
+     "note": "Cooking 85; recipe is a world drop"
+    }
+   ],
+   "professions": [
+    "fishing",
+    "cooking"
+   ],
+   "notes": "Steady demand for the costume food."
+  },
+  {
+   "id": "redridge-mountains-p131",
+   "page": 131,
+   "title": "Savory Whimsyfin Delight",
+   "category": "FISHING",
+   "level": null,
+   "suggestedLevel": 15,
+   "zone": "Redridge Mountains",
+   "faction": null,
+   "rowArt": "farm-row-fish-lake",
+   "zoneArt": "farm-zone-redridge-mountains",
+   "areas": [
+    {
+     "desc": "Fishing schools around Lake Everstill and the river through the zone",
+     "x": 33,
+     "y": 58,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Whimsyfin",
+     "vendor": 4,
+     "note": "fished from schools"
+    },
+    {
+     "name": "Savory Whimsyfin Delight",
+     "vendor": 5,
+     "note": "new WoW Forever food; recipe is a Redridge zone drop"
+    }
+   ],
+   "professions": [
+    "fishing",
+    "cooking"
+   ],
+   "notes": "New costume food (murloc/ogre transform)."
+  },
+  {
+   "id": "burning-steppes-p134",
+   "page": 134,
+   "title": "Black Dragonscales",
+   "category": "SKINNING",
+   "level": null,
+   "suggestedLevel": 55,
+   "zone": "Burning Steppes",
+   "faction": null,
+   "rowArt": "farm-row-dragonkin",
+   "zoneArt": "farm-zone-burning-steppes",
+   "areas": [
+    {
+     "desc": "Dragonkin groups in the north-east, east of Dreadmaul Rock (Terror Wing Path area)",
+     "x": 84,
+     "y": 35,
+     "confidence": "guess"
+    },
+    {
+     "desc": "Dragonkin groups on the far east side, south-east of Dreadmaul Rock",
+     "x": 88,
+     "y": 55,
+     "confidence": "guess"
+    },
+    {
+     "desc": "Small group in the south-centre",
+     "x": 70,
+     "y": 65,
+     "confidence": "guess"
+    },
+    {
+     "desc": "Group in the south-west near the Pillar of Ash",
+     "x": 35,
+     "y": 65,
+     "confidence": "guess"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Black Dragonspawn",
+     "inferred": true
+    },
+    {
+     "name": "Black Broodling",
+     "inferred": true
+    },
+    {
+     "name": "Black Wyrmkin",
+     "inferred": true
+    },
+    {
+     "name": "Black Drake",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Black Dragonscale",
+     "vendor": null,
+     "note": "warlock mount quest and crafts"
+    },
+    {
+     "name": "Thick Leather",
+     "vendor": null
+    },
+    {
+     "name": "Rugged Leather",
+     "vendor": null
+    },
+    {
+     "name": "Raw gold",
+     "vendor": 2200,
+     "note": "elites can drop 22s+ each"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Solid grind; elites drop good coin."
+  },
+  {
+   "id": "winterspring-p135",
+   "page": 135,
+   "title": "Frostsaber/Raw Gold",
+   "category": "SKINNING/RAW GOLD",
+   "level": null,
+   "suggestedLevel": 55,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-sabercat",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Dense frostsaber area north of Starfall Village, between Frostsaber Rock and The Hidden Grove",
+     "x": 49,
+     "y": 21,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Frostsaber",
+     "inferred": true
+    },
+    {
+     "name": "Frostsaber Huntress",
+     "inferred": true
+    },
+    {
+     "name": "Frostsaber Stalker",
+     "inferred": true
+    },
+    {
+     "name": "Frostsaber Cub",
+     "inferred": true
+    }
+   ],
+   "items": [
+    {
+     "name": "Frostsaber Leather",
+     "vendor": null
+    },
+    {
+     "name": "Rugged Leather",
+     "vendor": null
+    },
+    {
+     "name": "Thick Leather",
+     "vendor": null
+    },
+    {
+     "name": "Grey vendor items",
+     "vendor": null,
+     "note": "high vendor value"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Many spawns; good raw gold from greys plus leather."
+  },
+  {
+   "id": "un-goro-crater-p136",
+   "page": 136,
+   "title": "Devilsaur Leather",
+   "category": "SKINNING",
+   "level": null,
+   "suggestedLevel": 58,
+   "zone": "Un'Goro Crater",
+   "faction": null,
+   "rowArt": "farm-row-tyrant",
+   "zoneArt": "farm-zone-un-goro-crater",
+   "areas": [
+    {
+     "desc": "NW patrol (Devilsaur 1), north-west near the river; King Mosh nearby",
+     "x": 36,
+     "y": 28,
+     "confidence": "rough"
+    },
+    {
+     "desc": "W patrol (Devilsaur 2), west side running south past the western lake",
+     "x": 33,
+     "y": 45,
+     "confidence": "rough"
+    },
+    {
+     "desc": "S patrol (Devilsaur 3), south of Fire Plume Ridge",
+     "x": 50,
+     "y": 65,
+     "confidence": "rough"
+    },
+    {
+     "desc": "M patrol (Devilsaur 4), east of Fire Plume Ridge running north-south",
+     "x": 57,
+     "y": 52,
+     "confidence": "rough"
+    },
+    {
+     "desc": "N patrol (Devilsaur 5), north-east below Marshal's Refuge",
+     "x": 63,
+     "y": 25,
+     "confidence": "rough"
+    },
+    {
+     "desc": "E patrol (Devilsaur 6), east side near the eastern pools",
+     "x": 72,
+     "y": 45,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Devilsaur",
+     "inferred": false
+    },
+    {
+     "name": "Ironhide Devilsaur",
+     "inferred": true
+    },
+    {
+     "name": "King Mosh",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Devilsaur Leather",
+     "vendor": null
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Six devilsaur patrol paths across the crater; pages 136-137 show the same route map."
+  },
+  {
+   "id": "silithus-p141",
+   "page": 141,
+   "title": "Silithus",
+   "category": "Gathering route (Mining + Herbalism)",
+   "level": null,
+   "zone": "Silithus",
+   "faction": null,
+   "rowArt": "farm-row-lotus",
+   "zoneArt": "farm-zone-silithus",
+   "areas": [
+    {
+     "desc": "Two full-zone loops. Yellow (mining) follows the zone edges: north rim past Cenarion Hold toward Staghelm Point, down the east side, west along the south past Bronzebeard Encampment, up the west edge (small detour loop in the far north-west). Red (herbalism) is an inner loop through the northern hills, east of Cenarion Hold, down to the south-east hive, across the south-centre and back up the west.",
+     "x": null,
+     "y": null,
+     "confidence": "rough"
+    }
+   ],
+   "route": {
+    "mining_yellow": [
+     {
+      "x": 22,
+      "y": 25
+     },
+     {
+      "x": 50,
+      "y": 22
+     },
+     {
+      "x": 80,
+      "y": 40
+     },
+     {
+      "x": 78,
+      "y": 85
+     },
+     {
+      "x": 45,
+      "y": 88
+     },
+     {
+      "x": 20,
+      "y": 75
+     },
+     {
+      "x": 20,
+      "y": 45
+     }
+    ],
+    "herbalism_red": [
+     {
+      "x": 25,
+      "y": 28
+     },
+     {
+      "x": 50,
+      "y": 30
+     },
+     {
+      "x": 72,
+      "y": 40
+     },
+     {
+      "x": 70,
+      "y": 70
+     },
+     {
+      "x": 55,
+      "y": 80
+     },
+     {
+      "x": 30,
+      "y": 78
+     },
+     {
+      "x": 38,
+      "y": 55
+     },
+     {
+      "x": 20,
+      "y": 40
+     }
+    ]
+   },
+   "routeNote": {
+    "yellow": "Mining",
+    "red": "Herbalism"
+   },
+   "mobs": [],
+   "nodes": [
+    "Mining nodes (inferred)",
+    "Herb nodes (inferred)"
+   ],
+   "items": [
+    {
+     "name": "Black Lotus",
+     "vendor": null,
+     "note": "main value driver per p145"
+    },
+    {
+     "name": "Arcane Crystal",
+     "vendor": null,
+     "note": "rare mining proc; main value driver per p145"
+    }
+   ],
+   "professions": [
+    "Mining",
+    "Herbalism"
+   ],
+   "notes": "Colour legend is on this page. Use Gathermate2 for Black Lotus spawns; Black Lotus and Arcane Crystal procs drive gold/hr (p145)."
+  },
+  {
+   "id": "winterspring-p142",
+   "page": 142,
+   "title": "Winterspring",
+   "category": "Gathering route (Herbalism/Mining)",
+   "level": null,
+   "zone": "Winterspring",
+   "faction": null,
+   "rowArt": "farm-row-lotus",
+   "zoneArt": "farm-zone-winterspring",
+   "areas": [
+    {
+     "desc": "Single yellow loop: north to Frostsaber Rock, down the eastern mountain edge past Everlook to the south near Darkwhisper Gorge (small extra loop at the far south), back north-west, then a long western arm along the road past Starfall Village toward the Frostfire Hot Springs side.",
+     "x": null,
+     "y": null,
+     "confidence": "rough"
+    }
+   ],
+   "route": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+   },
+   "routeNote": {
+    "yellow": "single route; profession not labelled on this page (p141 legend: yellow = mining); likely used for both herbs and ore"
+   },
+   "mobs": [],
+   "nodes": [
+    "Herb nodes (inferred)",
+    "Mining nodes (inferred)"
+   ],
+   "items": [
+    {
+     "name": "Black Lotus",
+     "vendor": null,
+     "note": "main value driver per p145"
+    },
+    {
+     "name": "Arcane Crystal",
+     "vendor": null,
+     "note": "rare mining proc; main value driver per p145"
+    }
+   ],
+   "professions": [
+    "Herbalism",
+    "Mining"
+   ],
+   "notes": "Map is a crop; coords estimated from Everlook/Starfall. Use Gathermate2 for Black Lotus spawns; Black Lotus and Arcane Crystal procs drive gold/hr (p145)."
+  },
+  {
+   "id": "eastern-plaguelands-p143",
+   "page": 143,
+   "title": "Eastern Plaguelands",
+   "category": "Gathering route (Herbalism/Mining)",
+   "level": null,
+   "zone": "Eastern Plaguelands",
+   "faction": null,
+   "rowArt": "farm-row-lotus",
+   "zoneArt": "farm-zone-eastern-plaguelands",
+   "areas": [
+    {
+     "desc": "Single yellow snaking route: loop through Plaguewood (north-west), north-centre hills, a north-east loop near Northdale, down the east side to a loop at Tyr's Hand (south-east), west along the south past Corin's Crossing toward Darrowshire, then a loop up into the western hills.",
+     "x": null,
+     "y": null,
+     "confidence": "rough"
+    }
+   ],
+   "route": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": []
+   },
+   "routeNote": {
+    "yellow": "single route; profession not labelled on this page (p141 legend: yellow = mining); likely used for both herbs and ore"
+   },
+   "mobs": [],
+   "nodes": [
+    "Herb nodes (inferred)",
+    "Mining nodes (inferred)"
+   ],
+   "items": [
+    {
+     "name": "Black Lotus",
+     "vendor": null,
+     "note": "main value driver per p145"
+    },
+    {
+     "name": "Arcane Crystal",
+     "vendor": null,
+     "note": "rare mining proc; main value driver per p145"
+    }
+   ],
+   "professions": [
+    "Herbalism",
+    "Mining"
+   ],
+   "notes": "Skips the far north-east and Light's Hope area. Use Gathermate2 for Black Lotus spawns; Black Lotus and Arcane Crystal procs drive gold/hr (p145)."
+  },
+  {
+   "id": "burning-steppes-p144",
+   "page": 144,
+   "title": "Burning Steppes",
+   "category": "Gathering route (Herbalism/Mining)",
+   "level": null,
+   "zone": "Burning Steppes",
+   "faction": null,
+   "rowArt": "farm-row-lotus",
+   "zoneArt": "farm-zone-burning-steppes",
+   "areas": [
+    {
+     "desc": "Single yellow route across the zone: from Blackrock Mountain in the west along the south of its lava, east through the middle past Pillar of Ash and Ruins of Thaurissan, an inner loop toward Dreadmaul Rock, out to the far east edge and back west along the southern hills.",
+     "x": null,
+     "y": null,
+     "confidence": "rough"
+    }
+   ],
+   "route": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": []
+   },
+   "routeNote": {
+    "yellow": "single route; profession not labelled on this page (p141 legend: yellow = mining); likely used for both herbs and ore"
+   },
+   "mobs": [],
+   "nodes": [
+    "Mining nodes (inferred)",
+    "Herb nodes (inferred)"
+   ],
+   "items": [
+    {
+     "name": "Black Lotus",
+     "vendor": null,
+     "note": "main value driver per p145"
+    },
+    {
+     "name": "Arcane Crystal",
+     "vendor": null,
+     "note": "rare mining proc; main value driver per p145"
+    }
+   ],
+   "professions": [
+    "Mining",
+    "Herbalism"
+   ],
+   "notes": "East-west figure-of-eight across the zone. Use Gathermate2 for Black Lotus spawns; Black Lotus and Arcane Crystal procs drive gold/hr (p145)."
+  },
+  {
+   "id": "arathi-highlands-thundering-exiles",
+   "origin": "community video",
+   "title": "Thundering Exiles",
+   "category": "Quest Items + Materials",
+   "level": 38,
+   "zone": "Arathi Highlands",
+   "faction": null,
+   "rowArt": "farm-row-storm-elemental",
+   "zoneArt": "farm-zone-arathi-highlands",
+   "areas": [
+    {
+     "desc": "the stone circle in the middle of the zone, south-east of Refuge Pointe",
+     "x": 52,
+     "y": 51,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Thundering Exile",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Thundering Charm",
+     "vendor": 185,
+     "note": "warriors need it for a class quest"
+    },
+    {
+     "name": "Elemental Air",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "arathi-highlands-cresting-burning-exiles",
+   "origin": "community video",
+   "title": "Cresting and Burning Exiles",
+   "category": "Quest Items + Materials",
+   "level": 38,
+   "zone": "Arathi Highlands",
+   "faction": null,
+   "rowArt": "farm-row-water-elemental",
+   "zoneArt": "farm-zone-arathi-highlands",
+   "areas": [
+    {
+     "desc": "the stone circle in the north-east: Cresting Exiles (water)",
+     "x": 67,
+     "y": 30,
+     "confidence": "rough"
+    },
+    {
+     "desc": "the stone circle in the north-west: Burning Exiles (fire)",
+     "x": 26,
+     "y": 31,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Cresting Exile",
+     "inferred": false
+    },
+    {
+     "name": "Burning Exile",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Cresting Charm",
+     "vendor": 176,
+     "note": "warriors need it for a class quest"
+    },
+    {
+     "name": "Burning Charm",
+     "vendor": 178,
+     "note": "warriors need it for a class quest"
+    },
+    {
+     "name": "Elemental Water",
+     "vendor": 400
+    },
+    {
+     "name": "Elemental Fire",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "badlands-lesser-rock-elementals",
+   "origin": "community video",
+   "title": "Lesser Rock Elementals",
+   "category": "Vendor Trash + Materials",
+   "level": 37,
+   "zone": "Badlands",
+   "faction": null,
+   "rowArt": "farm-row-rock-elemental",
+   "zoneArt": "farm-zone-badlands",
+   "areas": [
+    {
+     "desc": "the rocky ground in the west of the zone, just east of Kargath",
+     "x": 19,
+     "y": 43,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Lesser Rock Elemental",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Lifeless Stone",
+     "vendor": 360,
+     "note": "grey"
+    },
+    {
+     "name": "Elemental Earth",
+     "vendor": 400
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "stranglethorn-vale-tigers",
+   "origin": "community video",
+   "title": "Stranglethorn Tigers",
+   "category": "Vendor Trash + Materials",
+   "level": 32,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-tiger",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "the jungle across the north of the zone, around Nesingwary's Expedition",
+     "x": 37,
+     "y": 14,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Stranglethorn Tiger",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Bristly Whisker",
+     "vendor": 733,
+     "note": "grey"
+    },
+    {
+     "name": "Tiger Meat",
+     "vendor": 87,
+     "note": "cooking"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "thousand-needles-sparkleshell-turtles",
+   "origin": "community video",
+   "title": "Sparkleshell Turtles",
+   "category": "Vendor Trash + Materials",
+   "level": 30,
+   "zone": "Thousand Needles",
+   "faction": null,
+   "rowArt": "farm-row-turtle-pale",
+   "zoneArt": "farm-zone-thousand-needles",
+   "areas": [
+    {
+     "desc": "the north-west of the Shimmering Flats: Sparkleshell Tortoises, level 30-31",
+     "x": 74,
+     "y": 58,
+     "confidence": "rough"
+    },
+    {
+     "desc": "the south of the flats: Sparkleshell Borers, level 32-33",
+     "x": 81,
+     "y": 85,
+     "confidence": "rough"
+    },
+    {
+     "desc": "the east of the flats: Sparkleshell Snappers, level 34-35",
+     "x": 83,
+     "y": 69,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Sparkleshell Tortoise",
+     "inferred": false
+    },
+    {
+     "name": "Sparkleshell Borer",
+     "inferred": false
+    },
+    {
+     "name": "Sparkleshell Snapper",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Speckled Shell Fragment",
+     "vendor": 903,
+     "note": "grey"
+    },
+    {
+     "name": "Turtle Meat",
+     "vendor": 87,
+     "note": "cooking"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "tanaris-surf-gliders",
+   "origin": "community video",
+   "title": "Surf Gliders",
+   "category": "Vendor Trash + Skinning",
+   "level": 48,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-turtle",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "the beach along the south coast",
+     "x": 58,
+     "y": 89,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Surf Glider",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Speckled Shell Fragment",
+     "vendor": 903,
+     "note": "grey"
+    },
+    {
+     "name": "Turtle Scale",
+     "vendor": 100
+    },
+    {
+     "name": "Thick Leather",
+     "vendor": 300,
+     "note": "skinning"
+    },
+    {
+     "name": "Rugged Leather",
+     "vendor": 500,
+     "note": "skinning"
+    }
+   ],
+   "professions": [
+    "skinning"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "blackrock-depths-pickpocket-run",
+   "origin": "community video",
+   "title": "Rogue Pickpocket Run",
+   "category": "DUNGEON",
+   "level": 60,
+   "zone": "Blackrock Depths",
+   "faction": null,
+   "rowArt": "farm-row-pyromancer",
+   "zoneArt": "farm-zone-blackrock-depths",
+   "areas": [
+    {
+     "desc": "Dungeon, for rogues: stay in stealth and pick the pockets around the Ring of Law, kill Pyromancer Loregrain, then reset. Five resets an hour.",
+     "x": null,
+     "y": null,
+     "confidence": null
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Pyromancer Loregrain",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Formula: Enchant Weapon - Fiery Weapon",
+     "vendor": 3000,
+     "note": "from the Pyromancer, roughly one run in five"
+    },
+    {
+     "name": "pickpocketed coin",
+     "vendor": null
+    },
+    {
+     "name": "healing potions",
+     "vendor": null
+    },
+    {
+     "name": "gems",
+     "vendor": null
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: the route and what it pays only."
+  },
+  {
+   "id": "stranglethorn-vale-trunk-fishing",
+   "origin": "community video",
+   "title": "Trunk Fishing (Stranglethorn)",
+   "category": "FISHING",
+   "level": 20,
+   "zone": "Stranglethorn Vale",
+   "faction": null,
+   "rowArt": "farm-row-wreckage",
+   "zoneArt": "farm-zone-stranglethorn-vale",
+   "areas": [
+    {
+     "desc": "Floating wreckage along the coast: from Grom'gol Base Camp south around Booty Bay, up the east side, and back. Needs Fishing 150 and a lure.",
+     "x": 32,
+     "y": 28,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [],
+   "items": [
+    {
+     "name": "Mithril Bound Trunk",
+     "vendor": null,
+     "note": "fished from floating wreckage and eel schools"
+    },
+    {
+     "name": "Mageweave Cloth",
+     "vendor": 250
+    },
+    {
+     "name": "Thick Leather",
+     "vendor": 300
+    },
+    {
+     "name": "Rugged Leather",
+     "vendor": 500
+    },
+    {
+     "name": "Runecloth",
+     "vendor": 400
+    },
+    {
+     "name": "Stonescale Eel",
+     "vendor": 10
+    }
+   ],
+   "professions": [
+    "fishing"
+   ],
+   "notes": "Added from a community video the owner supplied: the route and what it pays only."
+  },
+  {
+   "id": "wetlands-mottled-scytheclaws",
+   "origin": "community video",
+   "title": "Mottled Scytheclaws",
+   "category": "Vendor Trash + Materials",
+   "level": 25,
+   "zone": "Wetlands",
+   "faction": null,
+   "rowArt": "farm-row-raptor-green",
+   "zoneArt": "farm-zone-wetlands",
+   "areas": [
+    {
+     "desc": "around Whelgar's Excavation Site, in the west of the zone",
+     "x": 35,
+     "y": 48,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Mottled Scytheclaw",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Keen Raptor Tooth",
+     "vendor": 445,
+     "note": "grey"
+    },
+    {
+     "name": "Raptor Egg",
+     "vendor": 71,
+     "note": "cooking"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "hillsbrad-foothills-snapjaws",
+   "origin": "community video",
+   "title": "Snapjaws",
+   "category": "Vendor Trash + Materials",
+   "level": 30,
+   "zone": "Hillsbrad Foothills",
+   "faction": null,
+   "rowArt": "farm-row-turtle-green",
+   "zoneArt": "farm-zone-hillsbrad-foothills",
+   "areas": [
+    {
+     "desc": "along the river in the east of the zone, south of Tarren Mill",
+     "x": 67,
+     "y": 36,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Snapjaw",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Speckled Shell Fragment",
+     "vendor": 903,
+     "note": "grey"
+    },
+    {
+     "name": "Turtle Meat",
+     "vendor": 87,
+     "note": "cooking"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "dustwallow-marsh-darkfang-spiders",
+   "origin": "community video",
+   "title": "Darkfang Spiders",
+   "category": "Vendor Trash + Materials",
+   "level": 35,
+   "zone": "Dustwallow Marsh",
+   "faction": null,
+   "rowArt": "farm-row-spider-orange",
+   "zoneArt": "farm-zone-dustwallow-marsh",
+   "areas": [
+    {
+     "desc": "the swamp across the north of the zone",
+     "x": 49,
+     "y": 25,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Darkfang Spider",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Dripping Spider Mandible",
+     "vendor": 583,
+     "note": "grey"
+    },
+    {
+     "name": "Shadow Silk",
+     "vendor": 1000,
+     "note": "tailoring"
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "badlands-ridge-stalker-patriarchs",
+   "origin": "community video",
+   "title": "Ridge Stalker Patriarchs",
+   "category": "Vendor Trash + Materials",
+   "level": 40,
+   "zone": "Badlands",
+   "faction": null,
+   "rowArt": "farm-row-sabercat-spotted",
+   "zoneArt": "farm-zone-badlands",
+   "areas": [
+    {
+     "desc": "the south-west of the zone",
+     "x": 19,
+     "y": 67,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Ridge Stalker Patriarch",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Long Soft Tail",
+     "vendor": 806,
+     "note": "grey"
+    },
+    {
+     "name": "Tiger Meat",
+     "vendor": 87,
+     "note": "cooking"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "tanaris-rocs",
+   "origin": "community video",
+   "title": "Rocs and Fire Rocs",
+   "category": "Vendor Trash + Materials",
+   "level": 41,
+   "zone": "Tanaris",
+   "faction": null,
+   "rowArt": "farm-row-firebird",
+   "zoneArt": "farm-zone-tanaris",
+   "areas": [
+    {
+     "desc": "the desert around Gadgetzan, in the north: Rocs, level 41-43",
+     "x": 50,
+     "y": 29,
+     "confidence": "rough"
+    },
+    {
+     "desc": "the sands south-west of Gadgetzan: Fire Rocs, level 43-45",
+     "x": 48,
+     "y": 42,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Roc",
+     "inferred": false
+    },
+    {
+     "name": "Fire Roc",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Giant Egg",
+     "vendor": 150,
+     "note": "cooking"
+    },
+    {
+     "name": "Razor-sharp Beak",
+     "vendor": 804,
+     "note": "grey"
+    }
+   ],
+   "professions": [],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  },
+  {
+   "id": "feralas-ironfur-bears",
+   "origin": "community video",
+   "title": "Ironfur Bears",
+   "category": "Vendor Trash",
+   "level": 41,
+   "zone": "Feralas",
+   "faction": null,
+   "rowArt": "farm-row-bear-grey",
+   "zoneArt": "farm-zone-feralas",
+   "areas": [
+    {
+     "desc": "the forest in the east of the zone: Ironfur Bears, level 41-42",
+     "x": 74,
+     "y": 44,
+     "confidence": "rough"
+    },
+    {
+     "desc": "the middle of the zone: Grizzled Ironfur Bears, level 44-45",
+     "x": 61,
+     "y": 51,
+     "confidence": "rough"
+    }
+   ],
+   "mobs": [
+    {
+     "name": "Ironfur Bear",
+     "inferred": false
+    },
+    {
+     "name": "Grizzled Ironfur Bear",
+     "inferred": false
+    }
+   ],
+   "items": [
+    {
+     "name": "Bear Jaw",
+     "vendor": 898,
+     "note": "grey"
+    },
+    {
+     "name": "Large Bear Bone",
+     "vendor": 1484,
+     "note": "grey"
+    }
+   ],
+   "professions": [
+    "skinning (optional)"
+   ],
+   "notes": "Added from a community video the owner supplied: place, creature and level only. Spawn area from Wowhead, drop chances from the cmangos Classic database."
+  }
+ ],
+ "lists": [
+  {
+   "page": 17,
+   "title": "Profession Alt Armies (cooldown crafts)",
+   "items": [
+    "Mooncloth (Tailoring, 4-day cd)",
+    "Arcanite Bar (Alchemy, 24h cd)",
+    "Essence transmutes (Alchemy, 24h cd)",
+    "Cured Rugged Hide (Leatherworking, 3-day cd)",
+    "Elemental Essences (Dedicated Study legacy perk, 23h cd)"
+   ]
+  },
+  {
+   "page": 24,
+   "title": "Starting Out (Enchanting wands)",
+   "items": [
+    "Lesser Magic Wand (vendor 508c, Enchanting 10)",
+    "Greater Magic Wand (vendor 1535c, Enchanting 70)",
+    "Heavy Linen Gloves (craft to disenchant)"
+   ]
+  },
+  {
+   "page": 25,
+   "title": "Invest Early",
+   "items": [
+    "Tough Condor Meat",
+    "Swiftthistle",
+    "Elemental items (Earth, Fire, etc.)",
+    "Larval Acid",
+    "Golden Pearl",
+    "Ironweb Spider Silk",
+    "Epic BoE items (e.g. Staff of Jordan)"
+   ]
+  },
+  {
+   "page": 55,
+   "title": "Quest Items (Horde specific)",
+   "items": [
+    "Ashenvale/Stonetalon: Deadly Bronze Potion (or Shredder Operating Manual)",
+    "Ashenvale/Stonetalon: Mana Potion / Healing Potion",
+    "Barrens/Hillsbrad: Strong Troll's Blood Potion",
+    "Barrens/Hillsbrad: Elixir of Agility x2"
+   ]
+  },
+  {
+   "page": 56,
+   "title": "Quest Items (Badlands, Un'Goro/Tanaris, Alliance-specific)",
+   "items": [
+    "Blue Pearl x9 (Pearl Diving)",
+    "Frost Oil",
+    "Healing Potion",
+    "Lesser Invisibility Potion",
+    "Gyrochronatom",
+    "Patterned Bronze Bracers",
+    "Mithril Casing (A Little Help From My Friends)",
+    "Power Crystals x7 each (Red, Blue, Green, Yellow)",
+    "Un'Goro Soil x20-25",
+    "Alliance: Bronze Tube (Look To The Stars)",
+    "Alliance: Hillman's Cloak (Costly Menace)",
+    "Alliance: Bolt of Woolen Cloth",
+    "Alliance: Turtle Meat x10",
+    "Alliance: Minor Mana Potion x4",
+    "Alliance: Elixir of Minor Fortitude x2",
+    "Alliance: Elixir of Fortitude x2 (A Short Incubation)"
+   ]
+  },
+  {
+   "page": 77,
+   "title": "Iridescent Pearl (info)",
+   "items": [
+    "Iridescent Pearl (sell 750c; used in new BoP Leatherworking crafts)"
+   ]
+  },
+  {
+   "page": 78,
+   "title": "New Leatherworking items (Iridescent Pearl crafts)",
+   "items": [
+    "Mender's Leather Belt",
+    "Mender's Leather Boots",
+    "Mender's Leather Bracers",
+    "Mender's Leather Gauntlets",
+    "Mender's Leather Gloves",
+    "Mender's Leather Shoes",
+    "Mender's Leather Shoulder",
+    "Mender's Leather Waistguard",
+    "Mender's Mail Belt",
+    "Mender's Mail Boots",
+    "Mender's Mail Bracers",
+    "Mender's Mail Gauntlets",
+    "Mender's Mail Sabatons",
+    "Mender's Mail Shoulder"
+   ]
+  },
+  {
+   "page": 81,
+   "title": "Non Profession Material Farms (essence sell prices)",
+   "items": [
+    "Essence of Fire (400c)",
+    "Essence of Air (400c)",
+    "Essence of Earth (400c)",
+    "Essence of Water (400c)",
+    "Living Essence (500c)",
+    "Essence of Undeath (1000c)"
+   ]
+  },
+  {
+   "page": 82,
+   "title": "Essence of Water New Items",
+   "items": [
+    "Broodwatcher's Belt",
+    "Broodwatcher's Clenchers",
+    "Broodwatcher's Treaders",
+    "Dawn Armor",
+    "Dormant Heart of the Mountain",
+    "Essence of Innovation",
+    "Gnomish Weather Machine",
+    "Living Crown",
+    "Powerful Poultice",
+    "Swarmtender's Cord",
+    "Swarmtender's Footpads",
+    "Swarmtender's Gloves"
+   ]
+  },
+  {
+   "page": 85,
+   "title": "Essence of Fire New Items",
+   "items": [
+    "Enriched Thorium Breastplate",
+    "Enriched Thorium Helm",
+    "Essence of Innovation",
+    "Gnomish Weather Machine",
+    "Goregasher Grips",
+    "Goregasher Stompers",
+    "Goregasher Support",
+    "Martyr's Legplates",
+    "Scalegut Belt",
+    "Scalegut Clenchers",
+    "Scalegut Treaders"
+   ]
+  },
+  {
+   "page": 88,
+   "title": "Essence of Air New Items",
+   "items": [
+    "Bileblister Boots",
+    "Bileblister Claws",
+    "Bileblister Girdle",
+    "Bold Dirk",
+    "Champion's Legplates",
+    "Charged Mithril Battleaxe",
+    "Dimensional Transporter - Mt. Hyjal",
+    "Enriched Thorium Breastplate",
+    "Enriched Thorium Leggings",
+    "Essence of Innovation",
+    "Gnomish Weather Machine",
+    "Stealthman 52",
+    "Thorium Cestus",
+    "Venomspew Cord",
+    "Venomspew Footpads",
+    "Venomspew Gloves"
+   ]
+  },
+  {
+   "page": 89,
+   "title": "Essence of Earth New Items",
+   "items": [
+    "Clutchlord's Grips",
+    "Clutchlord's Stompers",
+    "Clutchlord's Support",
+    "Earthenweave Boots",
+    "Earthenweave Cord",
+    "Earthenweave Crown",
+    "Earthenweave Cuffs",
+    "Earthenweave Gloves",
+    "Earthenweave Leggings",
+    "Earthenweave Mantle",
+    "Earthenweave Vest",
+    "Enchant 2H Weapon - Mighty Spell Power",
+    "Enchant Gloves - Superior Strength",
+    "Essence of Innovation",
+    "Gnomish Weather Machine",
+    "Hivethrasher's Boots",
+    "Hivethrasher's Claws",
+    "Hivethrasher's Girdle",
+    "Molten Heart of the Mountain",
+    "Thorium Greatmace"
+   ]
+  },
+  {
+   "page": 91,
+   "title": "Living Essence New Items",
+   "items": [
+    "Living Crown",
+    "Thorium Poleaxe",
+    "Timbermaw Tunic"
+   ]
+  },
+  {
+   "page": 93,
+   "title": "Essence Of Undeath New Items",
+   "items": [
+    "Enchant 2H Weapon - Mighty Spell Power",
+    "Frozen Heart of the Mountain"
+   ]
+  },
+  {
+   "page": 104,
+   "title": "Twink BoE items - lvl 19 bracket",
+   "items": [
+    "Shadowfang",
+    "Feet of the Lynx",
+    "Twisted Chanter's Staff",
+    "Keller's Girdle",
+    "Sanguine Sandals",
+    "Sentry Cloak"
+   ]
+  },
+  {
+   "page": 104,
+   "title": "Twink BoE items - lvl 29 bracket",
+   "items": [
+    "Tigerstrike Mantle",
+    "Cobalt Crusher",
+    "Zealot Blade",
+    "Staff of the Blessed Seer (written 'Blesser Seer')",
+    "Mantle of Thieves",
+    "Gloomshroud Armor",
+    "Forest Tracker Epaulets",
+    "Hotshot Pilot's Gloves"
+   ]
+  },
+  {
+   "page": 105,
+   "title": "Twink BoE items - lvl 39 bracket",
+   "items": [
+    "Staff of Jordan",
+    "Krol Blade",
+    "Bow of Searing Arrows",
+    "Underworld Band"
+   ]
+  },
+  {
+   "page": 127,
+   "title": "Crate fishing gear (skill stack)",
+   "items": [
+    "Expert Fishing - The Bass and You (Old Man Heming, Booty Bay)",
+    "Big Iron Fishing Pole (+20)",
+    "Nat Pagle's Extreme Angler FC-5000 (+25, Horde quest in Hinterlands)",
+    "Bright Baubles (+75)",
+    "Aquadynamic Fish Attractor (+100)"
+   ]
+  },
+  {
+   "page": 133,
+   "title": "Gathering legacy perk",
+   "items": [
+    "Bountiful Harvest (100% more scarce materials from Mining, Herbalism, Skinning)"
+   ]
+  },
+  {
+   "page": 140,
+   "title": "Recommended gathering addons",
+   "items": [
+    "GatherMate2",
+    "GatherMate2_Data"
+   ]
+  },
+  {
+   "page": 146,
+   "title": "Simple Crafting (section intro)",
+   "profession": "Tailoring/Leatherworking",
+   "items": [],
+   "note": "Intro page only; no items listed."
+  },
+  {
+   "page": 147,
+   "title": "New Tailoring Crafts",
+   "profession": "Tailoring",
+   "items": [
+    {
+     "name": "Swarmtender's Cord",
+     "craftSkill": 295,
+     "slot": "Cloth Waist",
+     "ilvl": 58,
+     "patternRequires": 290,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 6
+      },
+      {
+       "name": "Small Brilliant Shard",
+       "qty": 1
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Mana-infused Cord",
+     "craftSkill": 310,
+     "slot": "Cloth Waist",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Mooncloth",
+       "qty": 2
+      },
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 7
+      }
+     ]
+    },
+    {
+     "name": "Cloak of Earth and Sky",
+     "craftSkill": 310,
+     "slot": "Cloth Back",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 1
+      },
+      {
+       "name": "Mooncloth",
+       "qty": 1
+      },
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 5
+      }
+     ]
+    },
+    {
+     "name": "Fel Cape",
+     "craftSkill": 310,
+     "slot": "Cloth Back",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 1
+      },
+      {
+       "name": "Mooncloth",
+       "qty": 1
+      },
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 5
+      }
+     ]
+    }
+   ],
+   "note": "bop = item binds when picked up."
+  },
+  {
+   "page": 148,
+   "title": "New Tailoring Crafts",
+   "profession": "Tailoring",
+   "items": [
+    {
+     "name": "Swarmtender's Gloves",
+     "craftSkill": 290,
+     "slot": "Cloth Hands",
+     "ilvl": 58,
+     "patternRequires": 285,
+     "reputation": "Cenarion Circle Friendly",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 4
+      },
+      {
+       "name": "Small Brilliant Shard",
+       "qty": 1
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Ghostweave Hood",
+     "craftSkill": 275,
+     "slot": "Cloth Head",
+     "ilvl": 61,
+     "patternRequires": 260,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 6
+      },
+      {
+       "name": "Ghost Dye",
+       "qty": 3
+      },
+      {
+       "name": "Ironweb Spider Silk",
+       "qty": 2
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Earthenweave Crown",
+     "craftSkill": 275,
+     "slot": "Cloth Head",
+     "ilvl": 61,
+     "patternRequires": 260,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 6
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Earthenweave Leggings",
+     "craftSkill": 260,
+     "slot": "Cloth Legs",
+     "ilvl": 58,
+     "patternRequires": 245,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 6
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 2
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 149,
+   "title": "New Tailoring Crafts",
+   "profession": "Tailoring",
+   "items": [
+    {
+     "name": "Earthenweave Vest",
+     "craftSkill": 265,
+     "slot": "Cloth Chest",
+     "ilvl": 59,
+     "patternRequires": 250,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 8
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 1
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Ghostweave Boots",
+     "craftSkill": 265,
+     "slot": "Cloth Feet",
+     "ilvl": 60,
+     "patternRequires": 255,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 4
+      },
+      {
+       "name": "Ghost Dye",
+       "qty": 2
+      },
+      {
+       "name": "Ironweb Spider Silk",
+       "qty": 1
+      },
+      {
+       "name": "Rugged Leather",
+       "qty": 2
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Swarmtender's Footpads",
+     "craftSkill": 295,
+     "slot": "Cloth Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 5
+      },
+      {
+       "name": "Small Brilliant Shard",
+       "qty": 1
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Rime-encrusted Boots",
+     "craftSkill": 310,
+     "slot": "Cloth Feet",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Mooncloth",
+       "qty": 2
+      },
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 150,
+   "title": "New Tailoring Crafts",
+   "profession": "Tailoring",
+   "items": [
+    {
+     "name": "Earthenweave Mantle",
+     "craftSkill": 255,
+     "slot": "Cloth Shoulder",
+     "ilvl": 57,
+     "patternRequires": 240,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 6
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 1
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Ghostweave Mantle",
+     "craftSkill": 265,
+     "slot": "Cloth Shoulder",
+     "ilvl": 59,
+     "patternRequires": 250,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Bolt of Runecloth",
+       "qty": 5
+      },
+      {
+       "name": "Ghost Dye",
+       "qty": 3
+      },
+      {
+       "name": "Ironweb Spider Silk",
+       "qty": 1
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 151,
+   "title": "New Reagent Bags",
+   "profession": "Tailoring",
+   "items": [
+    {
+     "name": "Linen Reagent Bag",
+     "craftSkill": 30,
+     "slot": "Bag",
+     "ilvl": 5,
+     "patternRequires": 5,
+     "bop": false
+    },
+    {
+     "name": "Woolen Reagent Bag",
+     "craftSkill": 75,
+     "slot": "Bag",
+     "ilvl": 15,
+     "patternRequires": 70,
+     "bop": false
+    },
+    {
+     "name": "Silk Reagent Bag",
+     "craftSkill": 135,
+     "slot": "Bag",
+     "ilvl": 25,
+     "patternRequires": 125,
+     "bop": true
+    },
+    {
+     "name": "Mageweave Reagent Bag",
+     "craftSkill": 205,
+     "slot": "Bag",
+     "ilvl": 35,
+     "patternRequires": 190,
+     "bop": true
+    },
+    {
+     "name": "Runecloth Reagent Bag",
+     "craftSkill": 230,
+     "slot": "Bag",
+     "ilvl": 52,
+     "patternRequires": 215,
+     "bop": true
+    },
+    {
+     "name": "Mooncloth Reagent Bag",
+     "craftSkill": 270,
+     "slot": "Bag",
+     "ilvl": 60,
+     "patternRequires": 255,
+     "bop": true
+    },
+    {
+     "name": "Bottomless Reagent Bag",
+     "craftSkill": 315,
+     "slot": "Bag",
+     "ilvl": 62,
+     "patternRequires": 300,
+     "bop": false
+    },
+    {
+     "name": "Felblood Soul Bag",
+     "craftSkill": 310,
+     "slot": "Bag",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true
+    }
+   ],
+   "note": "Reagents not shown for bags; expected to sell well."
+  },
+  {
+   "page": 152,
+   "title": "Tailoring Crafts (author's focus)",
+   "profession": "Tailoring",
+   "items": [
+    "Runecloth Bag",
+    "Dreamweave Gloves",
+    "Dreamweave Vest",
+    "Dreamweave Circlet",
+    "Felcloth Robe",
+    "Felcloth Hood",
+    "Felcloth Boots"
+   ],
+   "note": "Also suggests buying raw cloth -> bolts -> bags."
+  },
+  {
+   "page": 153,
+   "title": "Leatherworking Crafts (author's focus)",
+   "profession": "Leatherworking",
+   "items": [
+    "Devilsaur Leggings",
+    "Devilsaur Gauntlets",
+    "Wolfshead Helm",
+    "Deviate Scale items",
+    "Wicked Leather items"
+   ]
+  },
+  {
+   "page": 154,
+   "title": "Leatherworking Crafts - new Armor Kits",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Forceful Medium Armor Kit",
+     "craftSkill": 95,
+     "slot": null,
+     "ilvl": 15,
+     "patternRequires": 80,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Medium Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Strange Dust",
+       "qty": 2
+      },
+      {
+       "name": "Elixir of Minor Strength",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Mystic Medium Armor Kit",
+     "craftSkill": 95,
+     "slot": null,
+     "ilvl": 15,
+     "patternRequires": 80,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Medium Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Strange Dust",
+       "qty": 2
+      },
+      {
+       "name": "Minor Mana Potion",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Mystic Heavy Armor Kit",
+     "craftSkill": 155,
+     "slot": null,
+     "ilvl": 30,
+     "patternRequires": 135,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Heavy Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Soul Dust",
+       "qty": 2
+      },
+      {
+       "name": "Lesser Mana Potion",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Forceful Thick Armor Kit",
+     "craftSkill": 205,
+     "slot": null,
+     "ilvl": 40,
+     "patternRequires": 185,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thick Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Vision Dust",
+       "qty": 2
+      },
+      {
+       "name": "Elixir of Ogre Strength",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Forceful Rugged Armor Kit",
+     "craftSkill": 235,
+     "slot": null,
+     "ilvl": 50,
+     "patternRequires": 235,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Dream Dust",
+       "qty": 2
+      },
+      {
+       "name": "Elixir of Greater Strength",
+       "qty": 2
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 1
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Mystic Rugged Armor Kit",
+     "craftSkill": 235,
+     "slot": null,
+     "ilvl": 50,
+     "patternRequires": 235,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Rugged Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Dream Dust",
+       "qty": 2
+      },
+      {
+       "name": "Major Mana Potion",
+       "qty": 2
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 1
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 1
+      }
+     ]
+    }
+   ],
+   "note": "New Forever armor kit variants (defense/spellpower/attack power)."
+  },
+  {
+   "page": 155,
+   "title": "Leatherworking Crafts - new Armor Kits",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Forceful Heavy Armor Kit",
+     "craftSkill": 155,
+     "slot": null,
+     "ilvl": 30,
+     "patternRequires": 135,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Heavy Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Soul Dust",
+       "qty": 2
+      },
+      {
+       "name": "Elixir of Giant Growth",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Mystic Thick Armor Kit",
+     "craftSkill": 205,
+     "slot": null,
+     "ilvl": 40,
+     "patternRequires": 185,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thick Armor Kit",
+       "qty": 1
+      },
+      {
+       "name": "Vision Dust",
+       "qty": 2
+      },
+      {
+       "name": "Mana Potion",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Wild Leather Armor Kit",
+     "craftSkill": 310,
+     "slot": null,
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Fel Leather",
+       "qty": 22
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 156,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Hivethrasher's Girdle",
+     "craftSkill": 295,
+     "slot": "Leather Waist",
+     "ilvl": 58,
+     "patternRequires": 290,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 18
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Elderwild Waistcord",
+     "craftSkill": 310,
+     "slot": "Leather Waist",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 1
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 12
+      }
+     ]
+    },
+    {
+     "name": "Bileblister Boots",
+     "craftSkill": 295,
+     "slot": "Leather Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 15
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Air",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 157,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Timbermaw Tunic",
+     "craftSkill": 320,
+     "slot": "Leather Chest",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Enchanted Leather",
+       "qty": 6
+      },
+      {
+       "name": "Powerful Mojo",
+       "qty": 20
+      },
+      {
+       "name": "Living Essence",
+       "qty": 20
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 10
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    },
+    {
+     "name": "Dawn Armor",
+     "craftSkill": 320,
+     "slot": "Leather Chest",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Enchanted Leather",
+       "qty": 6
+      },
+      {
+       "name": "Guardian Stone",
+       "qty": 10
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 20
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 10
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 158,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Hivethrasher's Claws",
+     "craftSkill": 290,
+     "slot": "Leather Hands",
+     "ilvl": 58,
+     "patternRequires": 285,
+     "reputation": "Cenarion Circle Friendly",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 12
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Outlaw's Collar",
+     "craftSkill": 310,
+     "slot": "Leather Head",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 3
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 22
+      }
+     ]
+    },
+    {
+     "name": "Living Crown",
+     "craftSkill": 320,
+     "slot": "Leather Head",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Living Essence",
+       "qty": 20
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 20
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 10
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 159,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Warbear Helm",
+     "craftSkill": 320,
+     "slot": "Leather Head",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Warbear Leather",
+       "qty": 20
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 4
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 2
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    },
+    {
+     "name": "Elderwild Pants",
+     "craftSkill": 310,
+     "slot": "Leather Legs",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 3
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 18
+      }
+     ]
+    },
+    {
+     "name": "Ironfeather Leggings",
+     "craftSkill": 320,
+     "slot": "Leather Legs",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Ironfeather",
+       "qty": 120
+      },
+      {
+       "name": "Jade",
+       "qty": 4
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 2
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 4
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 160,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Broodwatcher's Treaders",
+     "craftSkill": 295,
+     "slot": "Mail Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Heavy Scorpid Scale",
+       "qty": 6
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Scalegut Treaders",
+     "craftSkill": 295,
+     "slot": "Mail Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Heavy Scorpid Scale",
+       "qty": 6
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Fire",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Broodwatcher's Clenchers",
+     "craftSkill": 290,
+     "slot": "Mail Hands",
+     "ilvl": 58,
+     "patternRequires": 285,
+     "reputation": "Cenarion Circle Friendly",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Heavy Scorpid Scale",
+       "qty": 5
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 3
+      },
+      {
+       "name": "Essence of Water",
+       "qty": 3
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 161,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Black Dragonscale Helm",
+     "craftSkill": 320,
+     "slot": "Mail Head",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Black Dragonscale",
+       "qty": 40
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 12
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    },
+    {
+     "name": "Blue Dragonscale Helm",
+     "craftSkill": 320,
+     "slot": "Mail Head",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Blue Dragonscale",
+       "qty": 40
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 12
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 6
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 162,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Pristine Scorpid Leggings",
+     "craftSkill": 320,
+     "slot": "Mail Legs",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Heavy Scorpid Scale",
+       "qty": 40
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 12
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    },
+    {
+     "name": "Red Dragonscale Leggings",
+     "craftSkill": 320,
+     "slot": "Mail Legs",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": false,
+     "reagents": [
+      {
+       "name": "Rugged Leather",
+       "qty": 20
+      },
+      {
+       "name": "Red Dragonscale",
+       "qty": 40
+      },
+      {
+       "name": "Enchanted Leather",
+       "qty": 12
+      },
+      {
+       "name": "Cured Rugged Hide",
+       "qty": 4
+      },
+      {
+       "name": "Pristine Scale",
+       "qty": 10
+      },
+      {
+       "name": "Rune Thread",
+       "qty": 2
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 163,
+   "title": "Leatherworking Crafts - new Forever crafts",
+   "profession": "Leatherworking",
+   "items": [
+    {
+     "name": "Eternity Pauldrons",
+     "craftSkill": 310,
+     "slot": "Mail Shoulder",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Fel Hide",
+       "qty": 1
+      },
+      {
+       "name": "Fel Leather",
+       "qty": 12
+      }
+     ]
+    }
+   ],
+   "note": "More new patterns exist but not yet datamined."
+  },
+  {
+   "page": 164,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Bagh Nakh",
+     "craftSkill": 320,
+     "slot": "Fist Weapon One-hand",
+     "ilvl": 63,
+     "patternRequires": 300,
+     "reputation": "Timbermaw Hold Revered",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 10
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 10
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 10
+      },
+      {
+       "name": "Star Ruby",
+       "qty": 4
+      },
+      {
+       "name": "Blue Sapphire",
+       "qty": 4
+      }
+     ]
+    },
+    {
+     "name": "Greenhammer",
+     "craftSkill": 310,
+     "slot": "Mace One-hand",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 16
+      }
+     ]
+    },
+    {
+     "name": "Ironwood Blade",
+     "craftSkill": 310,
+     "slot": "Sword One-hand",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 165,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Blessed Plate Belt",
+     "craftSkill": 290,
+     "slot": "Plate Waist",
+     "ilvl": 59,
+     "patternRequires": 270,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 18
+      },
+      {
+       "name": "Blue Sapphire",
+       "qty": 1
+      },
+      {
+       "name": "Iron Buckle",
+       "qty": 1
+      },
+      {
+       "name": "Rugged Leather",
+       "qty": 6
+      }
+     ]
+    },
+    {
+     "name": "Goregasher Support",
+     "craftSkill": 295,
+     "slot": "Plate Waist",
+     "ilvl": 58,
+     "patternRequires": 290,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 11
+      },
+      {
+       "name": "Enchanted Thorium Bar",
+       "qty": 5
+      },
+      {
+       "name": "Essence of Fire",
+       "qty": 3
+      },
+      {
+       "name": "Elemental Flux",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Clutchlord's Support",
+     "craftSkill": 295,
+     "slot": "Plate Waist",
+     "ilvl": 58,
+     "patternRequires": 290,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 11
+      },
+      {
+       "name": "Enchanted Thorium Bar",
+       "qty": 5
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 3
+      },
+      {
+       "name": "Elemental Flux",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 166,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Clutchlord's Stompers",
+     "craftSkill": 295,
+     "slot": "Plate Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 9
+      },
+      {
+       "name": "Enchanted Thorium Bar",
+       "qty": 5
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 3
+      },
+      {
+       "name": "Elemental Flux",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Goregasher Stompers",
+     "craftSkill": 295,
+     "slot": "Plate Feet",
+     "ilvl": 58,
+     "patternRequires": 295,
+     "reputation": "Cenarion Circle Honored",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 9
+      },
+      {
+       "name": "Enchanted Thorium Bar",
+       "qty": 5
+      },
+      {
+       "name": "Essence of Fire",
+       "qty": 3
+      },
+      {
+       "name": "Elemental Flux",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Depleted Thorium Sabatons",
+     "craftSkill": 310,
+     "slot": "Plate Feet",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 167,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Heavy Thorium Gauntlets",
+     "craftSkill": 310,
+     "slot": "Plate Hands",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 14
+      }
+     ]
+    },
+    {
+     "name": "Enriched Thorium Helm",
+     "craftSkill": 320,
+     "slot": "Plate Head",
+     "ilvl": 63,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 6
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 16
+      },
+      {
+       "name": "Essence of Fire",
+       "qty": 6
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 3
+      }
+     ]
+    },
+    {
+     "name": "Stalwart Helm",
+     "craftSkill": 320,
+     "slot": "Plate Head",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 12
+      },
+      {
+       "name": "Thorium Bar",
+       "qty": 80
+      },
+      {
+       "name": "Star Ruby",
+       "qty": 10
+      },
+      {
+       "name": "Azerothian Diamond",
+       "qty": 4
+      },
+      {
+       "name": "Black Pearl",
+       "qty": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 168,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Blessed Plate Leggings",
+     "craftSkill": 290,
+     "slot": "Plate Legs",
+     "ilvl": 59,
+     "patternRequires": 270,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 40
+      },
+      {
+       "name": "Blue Sapphire",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Azerothium Legplates",
+     "craftSkill": 310,
+     "slot": "Plate Legs",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 3
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 18
+      }
+     ]
+    },
+    {
+     "name": "Champion's Legplates",
+     "craftSkill": 320,
+     "slot": "Plate Legs",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 12
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 20
+      },
+      {
+       "name": "Essence of Air",
+       "qty": 10
+      },
+      {
+       "name": "Flask of Supreme Power",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Enriched Thorium Leggings",
+     "craftSkill": 320,
+     "slot": "Plate Legs",
+     "ilvl": 63,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 10
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 20
+      },
+      {
+       "name": "Essence of Air",
+       "qty": 6
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 169,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Martyr's Legplates",
+     "craftSkill": 320,
+     "slot": "Plate Legs",
+     "ilvl": 61,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 12
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 20
+      },
+      {
+       "name": "Essence of Fire",
+       "qty": 10
+      },
+      {
+       "name": "Flask of Distilled Wisdom",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Legionite Glaive",
+     "craftSkill": 320,
+     "slot": "Polearm Two-hand",
+     "ilvl": 63,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 15
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 8
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 10
+      },
+      {
+       "name": "Torbernite",
+       "qty": 4
+      },
+      {
+       "name": "Death Lotus",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "name": "Evergreen Shield",
+     "craftSkill": 310,
+     "slot": "Shield",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 2
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 170,
+   "title": "New Blacksmithing Crafts",
+   "profession": "Blacksmithing",
+   "items": [
+    {
+     "name": "Forest Defender's Axe",
+     "craftSkill": 310,
+     "slot": "Axe Two-hand",
+     "ilvl": 65,
+     "patternRequires": 300,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Malleable Essence of Nature",
+       "qty": 4
+      },
+      {
+       "name": "Legionite Bar",
+       "qty": 1
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 20
+      }
+     ]
+    },
+    {
+     "name": "Stormcarver",
+     "craftSkill": 320,
+     "slot": "Axe Two-hand",
+     "ilvl": 63,
+     "patternRequires": 300,
+     "reputation": "Timbermaw Hold Revered",
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Legionite Bar",
+       "qty": 20
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 10
+      },
+      {
+       "name": "Dense Grinding Stone",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "name": "Thorium Greatmace",
+     "craftSkill": 270,
+     "slot": "Mace Two-hand",
+     "ilvl": 55,
+     "patternRequires": 250,
+     "bop": true,
+     "reagents": [
+      {
+       "name": "Thorium Bar",
+       "qty": 30
+      },
+      {
+       "name": "Heavy Thorium Bar",
+       "qty": 4
+      },
+      {
+       "name": "Essence of Earth",
+       "qty": 4
+      },
+      {
+       "name": "Azerothium Bar",
+       "qty": 10
+      },
+      {
+       "name": "Dense Grinding Stone",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": 171,
+   "title": "Blacksmithing Crafts (author's focus)",
+   "profession": "Blacksmithing",
+   "items": [
+    "Mithril Spurs",
+    "Green Iron Hauberk",
+    "Lionheart Helmet"
+   ],
+   "note": "A fourth bullet on the page is empty."
+  },
+  {
+   "page": 172,
+   "title": "Inscription (?)",
+   "profession": "Inscription",
+   "items": [],
+   "note": "Speculative: Inscription seen in in-game statistics; stockpile herbs early. No items."
+  }
+ ],
+ "artNote": "rowArt and zoneArt name a picture (a .webp under art/ on the website, and art/app/ at phone size). A farm keeps its name even before the picture is made; the publish script leaves out names with no file."
+}

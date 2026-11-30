@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The gavel from the website's tab bar, as the small icon on price-alert notifications. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="m13.6,3.2 l5.2,5.2 -2.1,2.1 -5.2,-5.2zM9.9,6.9l5.2,5.2 -1.6,1.6 -5.2,-5.2zM7.2,9.6l5.2,5.2 -2.1,2.1 -5.2,-5.2zM13.2,13.9l1.5,-1.5 6.1,6.1a1.06,1.06 0,0 1,-1.5 1.5zM3.5,19.5h9v2h-9z" />
+</vector>

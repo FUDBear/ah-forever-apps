@@ -1,0 +1,8 @@
+{
+  "name": "auction-house-forever",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tools/*.test.mjs"
+  }
+}
