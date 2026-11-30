@@ -1,6 +1,6 @@
 // Offline support: the app shell is served from cache and refreshed in the background;
 // price data always tries the network first and falls back to the last copy.
-const SHELL = "ahs-shell-v23";
+const SHELL = "ahs-shell-v25";
 const DATA = "ahs-data";
 const FILES = ["./", "index.html", "style.css", "app.js", "ai.js", "ai-core.js", "firebase-config.json", "legal.css", "terms.html", "privacy.html", "support.html", "farms.js", "crafts.js", "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
