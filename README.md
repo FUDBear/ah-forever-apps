@@ -1,8 +1,6 @@
 # Auction House Forever
 
-<a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="72" align="right"></a>
-
-Built by [Tower Mountain Studios](https://towermountainstudios.com/), a custom AI software agency in Spokane, WA.
+![Auction House Forever: live auction house prices and a hybrid AI trading assistant on iPhone, Android and the web](docs/images/banner.jpg)
 
 A trading companion for players of WoW Forever: live auction house prices, price history and an AI assistant
 that finds what is worth buying tonight. It runs as a website, an iPhone app and an Android app, and its AI
@@ -23,6 +21,8 @@ it. The apps read prices from the live service, and each reads its Firebase sett
 
 Not affiliated with or endorsed by Blizzard Entertainment.
 
+![The same app on iPhone, the web and Android, each answering on its own device model](docs/images/platforms.jpg)
+
 ## Why it exists
 
 The auction house is where a player's gold is made or lost, and the game shows it one search at a time, with
@@ -40,7 +40,11 @@ Auction House Forever does that work on a phone:
 - **An assistant** that takes a request in plain words, explains a price, scans a market for the best buys and
   plans an evening's trading around a budget.
 
+![The toolkit: Deal scan, Market brief, Ask in plain words, Price read, Farms, Professions, Vendor flips, Reset candidates, Rare finds and Writs](docs/images/toolkit.jpg)
+
 ## How it uses Firebase AI Logic
+
+![Hybrid AI through Firebase AI Logic: the device model first for short private jobs, Gemini in the cloud for the heavy ones](docs/images/hybrid-ai.jpg)
 
 Every AI answer goes through Firebase AI Logic's hybrid inference. Each feature names the model it would
 rather have, and the other one is its fallback:
