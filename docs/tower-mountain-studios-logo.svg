@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1043 925.2">
+  <!-- Generator: Adobe Illustrator 29.8.7, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #ddaa19;
+      }
+    </style>
+  </defs>
+  <g>
+    <circle class="st0" cx="221.5" cy="162.3" r="32.3"/>
+    <polygon class="st0" points="256.1 585.5 233.2 185.7 209.7 185.7 180.5 696.8 187.5 696.8 256.1 585.5"/>
+  </g>
+  <g>
+    <circle class="st0" cx="465" cy="109.7" r="32.3"/>
+    <polygon class="st0" points="500.2 543.4 476.7 133.1 453.2 133.1 433.1 483.8 500.2 543.4"/>
+  </g>
+  <g>
+    <circle class="st0" cx="917.8" cy="287.6" r="32.3"/>
+    <polygon class="st0" points="956 822.1 958.8 822.1 929.6 311 906 311 887.5 634.9 956 822.1"/>
+  </g>
+  <path class="st0" d="M1024,897.5H19L350.8,359.8l168.3,149.6,223.9-380,281,768.1h0ZM155.1,821.6h760.3l-188.5-515.2-189.2,321.1-169.7-150.9-212.8,344.9h0Z"/>
+</svg>

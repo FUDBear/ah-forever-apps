@@ -1,5 +1,9 @@
 # Auction House Forever
 
+<a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="72" align="right"></a>
+
+Built by [Tower Mountain Studios](https://towermountainstudios.com/), a custom AI software agency in Spokane, WA.
+
 A trading companion for players of WoW Forever: live auction house prices, price history and an AI assistant
 that finds what is worth buying tonight. It runs as a website, an iPhone app and an Android app, and its AI
 is hybrid on all three: the device's own model answers when it can, and Gemini in the cloud answers when it
@@ -185,3 +189,15 @@ The iPhone app's tests run from Xcode (the `AHForever` scheme), and the Android 
   creatures and item names only), with spawn areas checked on Wowhead. `data/farms.json` says which is which.
 - **Artwork** was generated for this project.
 - **Typeface:** Cinzel, under the SIL Open Font License.
+
+## About Tower Mountain Studios
+
+<a href="https://towermountainstudios.com/"><img src="docs/tower-mountain-studios-logo.svg" alt="Tower Mountain Studios logo" width="120"></a>
+
+Auction House Forever is made by [Tower Mountain Studios](https://towermountainstudios.com/), a custom AI
+software agency in Spokane, Washington. The studio designs and builds AI software and tools for businesses
+across the Inland Northwest and beyond, from strategy to shipped systems: on-device and cloud AI, mobile apps
+and the services behind them, like this one.
+
+- **Website:** [towermountainstudios.com](https://towermountainstudios.com/)
+- **Contact:** hello@towermountainstudios.com
