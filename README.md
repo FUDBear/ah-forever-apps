@@ -8,6 +8,8 @@ is hybrid on all three: the device's own model answers when it can, and Gemini i
 can't, both through Firebase AI Logic.
 
 - **Try it:** https://auctionhouseforever.com (also at https://forever-ah-scout.web.app). Free, no account.
+- **Get the app:** [App Store](https://apps.apple.com/us/app/id6836656223) for iPhone ·
+  [Google Play](https://play.google.com/store/apps/details?id=com.tms.ahforever) for Android.
 - **Licence:** Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 - Built between November 18 and 30, 2026 for the #BuildHybridAI hackathon.
 

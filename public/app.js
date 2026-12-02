@@ -525,6 +525,13 @@ const PAGES = {
           <div class="actions"><button class="btn">Save</button><button type="button" class="btn plain" data-reset>Defaults</button>
             <span id="saved" class="note" role="status"></span></div>
         </form>
+        <h3>Get the app</h3>
+        <ul class="list">
+          <li><a class="row link" href="https://apps.apple.com/us/app/id6836656223" target="_blank" rel="noopener"><span class="mid"><span class="name">App Store</span>
+            <span class="meta wrap">For iPhone, with price alerts and Apple's on-device model</span></span><span class="chev" aria-hidden="true">↗</span></a></li>
+          <li><a class="row link" href="https://play.google.com/store/apps/details?id=com.tms.ahforever" target="_blank" rel="noopener"><span class="mid"><span class="name">Google Play</span>
+            <span class="meta wrap">For Android, with price alerts and Gemini Nano on the phone</span></span><span class="chev" aria-hidden="true">↗</span></a></li>
+        </ul>
         <h3>Data</h3><p class="note">${data}</p>
         <h3>About</h3><p class="note">Prices come from Blizzard's Game Data API. Not affiliated with Blizzard Entertainment.</p>
         <p class="note"><a href="support.html">Support</a> · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>`;
